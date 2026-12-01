@@ -1,6 +1,454 @@
 {
-  "generatedAt": "2026-11-30T13:56:25.317717+00:00",
+  "generatedAt": "2026-12-01T05:52:56.609477+00:00",
   "deals": [
+    {
+      "id": "c9f3f7314458543f4c4c",
+      "title": "Arctic King 48-Can Stainless Steel Beverage Fridge & Cooler + Free S&H",
+      "productTitle": "Arctic King 48-Can Stainless Steel Beverage Fridge & Cooler + Free S&H",
+      "articleTitle": "Arctic King 48-Can Stainless Steel Beverage Fridge & Cooler $49 + Free S&H",
+      "url": "https://slickdeals.net/f/20451771-arctic-king-48-can-stainless-steel-beverage-fridge-cooler-with-electrical-control-for-49-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Appliances",
+      "price": 49.0,
+      "description": "Arctic King 48-Can Stainless Steel Beverage Fridge & Cooler with Electrical Control, ARV48B1AST for $49 w/free shipping https://www.walmart.com/ip/Arctic.../998939796",
+      "published": "2026-12-01T05:41:35+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 49.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "48-CAN",
+      "group": "48-CAN",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "5b7a4ed67f31f38e0f32",
+      "title": "40-Oz Technivorm Moccamaster KBGV 10-Cup Coffee Maker (Various Colors) + Free S&H",
+      "productTitle": "40-Oz Technivorm Moccamaster KBGV 10-Cup Coffee Maker (Various Colors) + Free S&H",
+      "articleTitle": "40-Oz Technivorm Moccamaster KBGV 10-Cup Coffee Maker (Various Colors) $210.80 + Free S&H",
+      "url": "https://slickdeals.net/f/20442399-210-79-technivorm-moccamaster-53937-kbgv-10-cup-coffee-maker-40-ounce-1-25l-various-colors-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Appliances",
+      "price": 210.8,
+      "description": "$210.79: Technivorm Moccamaster 53937 KBGV 10-Cup Coffee Maker, 40 Ounce, 1.25l (Various Colors) at Amazon Shipping is free.[list][*]Color: Black [amazon.com][*]Color: Polished Silver...",
+      "published": "2026-12-01T05:30:57+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 210.8,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "10-CUP",
+      "group": "10-CUP",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "e104d90ccaef622c0e55",
+      "title": "55\" LG C6 OLED evo AI 4K Smart TV + Free S&H",
+      "productTitle": "55\" LG C6 OLED evo AI 4K Smart TV + Free S&H",
+      "articleTitle": "55\" LG C6 OLED evo AI 4K Smart TV $899 + Free S&H",
+      "url": "https://slickdeals.net/f/20447943-55-lg-c6-evo-ai-4k-hdr-smart-oled-tv-899-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 899.0,
+      "description": "Greentoe [greentoe.com] has *55\" LG C6 evo AI 4K HDR Smart OLED TV *on sale for *$899. Shipping is free.*",
+      "published": "2026-12-01T05:00:36+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 899.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "37bd50d496fb1c90f0ce",
+      "title": "MSI Crosshair Gaming Laptop: Ryzen 7 8840HX, 16\" QHD 240Hz, RTX 5070, 16GB DDR5, 1TB SSD + Free S&H",
+      "productTitle": "MSI Crosshair Gaming Laptop: Ryzen 7 8840HX, 16\" QHD 240Hz, RTX 5070, 16GB DDR5, 1TB SSD + Free S&H",
+      "articleTitle": "MSI Crosshair Gaming Laptop: Ryzen 7 8840HX, 16\" QHD 240Hz, RTX 5070, 16GB DDR5, 1TB SSD $1499 + Free S&H",
+      "url": "https://slickdeals.net/f/20443629-msi-crosshair-gaming-laptop-ryzen-7-8840hx-16-qhd-240hz-rtx-5070-16gb-ddr5-1tb-ssd-1499-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1499.0,
+      "description": "Key item features: * Model #: Crosshair A16 HX E8WGXK-052US * Battery Type: Lithium-Polymer * Graphic Card: NVIDIA® GeForce RTX™ 5070 8GB Laptop GPU * Processor: AMD Ryzen™ 7 8840HX * Screen:...",
+      "published": "2026-12-01T04:15:18+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 1499.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "8840HX",
+      "group": "8840HX",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "69cb4cd43470012bbd61",
+      "title": "256GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) + Free S&H",
+      "productTitle": "256GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) + Free S&H",
+      "articleTitle": "256GB Apple iPad Air M4 Chip 11\" Wi-Fi Tablet (2026, Various) $699 + Free S&H",
+      "url": "https://slickdeals.net/f/20445963-2026-apple-11-ipad-air-tablet-m4-wi-fi-256gb-699-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 699.0,
+      "description": "Amazon [amazon.com] has *2026 Apple 11\" iPad Air Tablet (M4, Wi-Fi, 256GB)* for *$699.00*. *Shipping is free*. Available Colors[list][*]Starlight [amazon.com] *$699*[*]Space Gray [amazon.com]...",
+      "published": "2026-12-01T04:03:53+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 699.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "77d4bd95f13a108b7b64",
+      "title": "1 BY ONE Bluetooth Turntable HiFi System w/ 36-Watt Bookshelf Speakers for w/ Prime +",
+      "productTitle": "1 BY ONE Bluetooth Turntable HiFi System w/ 36-Watt Bookshelf Speakers for w/ Prime +",
+      "articleTitle": "1 BY ONE Bluetooth Turntable HiFi System w/ 36-Watt Bookshelf Speakers for $190 w/ Prime + free shipping",
+      "url": "https://www.dealnews.com/1-BY-ONE-Bluetooth-Turntable-Hi-Fi-System-w-36-Watt-Bookshelf-Speakers-for-190-w-Prime-free-shipping/22450901.html?iref=rss",
+      "source": "DealNews",
+      "category": "Furniture",
+      "price": 190.0,
+      "description": "1 BY ONE's Bluetooth turntable system is $190 for Prime members at Amazon during its Cyber Monday sale, which beats its Amazon all-time low of $199. The 90-day average on Amazon is $298. The bundle includes a turntable and a pair of bookshelf speakers, so no extra audio gear is needed to play records. Shipping is free. Offer ends November 30. Buy N",
+      "published": "2026-12-01T02:24:40+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 190.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "36-WATT",
+      "group": "36-WATT",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "8ac2cf1e61c84b868378",
+      "title": "Bose QuietComfort Bluetooth Noise Cancelling Over-Ear Headphones for +",
+      "productTitle": "Bose QuietComfort Bluetooth Noise Cancelling Over-Ear Headphones for +",
+      "articleTitle": "Bose QuietComfort Bluetooth Noise Cancelling Over-Ear Headphones for $125 + free shipping",
+      "url": "https://www.dealnews.com/Bose-Quiet-Comfort-Bluetooth-Noise-Cancelling-Over-Ear-Headphones-for-125-free-shipping/22450900.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 125.0,
+      "description": "Walmart offers the Bose QuietComfort Bluetooth Noise Cancelling Over-Ear Headphones in several colors for $124.88. That's a $44 low and its best-ever price. Shipping is free. Buy Now at Walmart Features Active noise cancellation with Quiet and Aware modes Up to 24 hours of battery life per charge Bluetooth 5.1 with multipoint connection to multiple",
+      "published": "2026-12-01T02:24:11+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 125.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f01fa1e56eb015b3958a",
+      "title": "SleekJtre Massage Heated Reclining Big & Tall Office Chair w/ Footrest for +",
+      "productTitle": "SleekJtre Massage Heated Reclining Big & Tall Office Chair w/ Footrest for +",
+      "articleTitle": "SleekJtre Massage Heated Reclining Big & Tall Office Chair w/ Footrest for $161 + free shipping",
+      "url": "https://www.dealnews.com/Sleek-Jtre-Massage-Heated-Reclining-Big-Tall-Office-Chair-w-Footrest-for-161-free-shipping/22450885.html?iref=rss",
+      "source": "DealNews",
+      "category": "Furniture",
+      "price": 161.0,
+      "description": "This SleekJtre massage chair matches its Amazon all-time low of $161, and sits below its 90-day average of $187. It combines heating, 8 massage modes, a recline function, and a footrest, with a 500-lb. weight capacity. Shipping is free. Buy Now at Amazon Features 6-point vibration massage with 8 modes Built-in heating function Backrest reclines fro",
+      "published": "2026-12-01T02:12:53+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 161.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "cf0d7d0710050f3abea5",
+      "title": "GTRACING Adjustable Height RGB Electric Sit or Stand Computer Desk w/ LED Lights for +",
+      "productTitle": "GTRACING Adjustable Height RGB Electric Sit or Stand Computer Desk w/ LED Lights for +",
+      "articleTitle": "GTRACING Adjustable Height RGB Electric Sit or Stand Computer Desk w/ LED Lights for $74 + free shipping",
+      "url": "https://www.dealnews.com/GTRACING-Adjustable-Height-RGB-Electric-Sit-or-Stand-Computer-Desk-w-LED-Lights-for-74-free-shipping/22450862.html?iref=rss",
+      "source": "DealNews",
+      "category": "Furniture",
+      "price": 74.0,
+      "description": "Walmart offers the GTRACING adjustable height electric computer desk for $74. That's a savings of half off the list price. Shipping is free. Buy Now at Walmart Features Electric height adjustment from 28.34\" to 45.28\" Desktop measures 43.31\" W x 23.62\" D Memory function saves preferred sit and stand heights Customizable RGB LED lighting",
+      "published": "2026-12-01T01:56:37+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 74.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c3704f09efbc96ab5ffd",
+      "title": "Apple MacBook Neo A18 Pro 13\" Laptop PC w/ 512GB SSD for +",
+      "productTitle": "Apple MacBook Neo A18 Pro 13\" Laptop PC w/ 512GB SSD for +",
+      "articleTitle": "Apple MacBook Neo A18 Pro 13\" Laptop PC w/ 512GB SSD for $699 + free shipping",
+      "url": "https://www.dealnews.com/Apple-Mac-Book-Neo-A18-Pro-13-Laptop-PC-w-512-GB-SSD-for-699-free-shipping/22450860.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 699.0,
+      "description": "Walmart offers the Apple MacBook Neo A18 Pro 13\" Laptop PC with 512GB SSD for $699, down from $799. Shipping is free Buy Now at Walmart Features 13\" Liquid Retina display Apple A18 Pro chip with 6-core CPU and 5-core GPU 8GB memory and 512GB SSD storage Up to 16 hours of battery life Touch ID, 1080p camera, and two speakers",
+      "published": "2026-12-01T01:46:49+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 699.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "412d1e52e7a01357582f",
+      "title": "Shark Cordless Pet Stick Vacuum Cleaner for +",
+      "productTitle": "Shark Cordless Pet Stick Vacuum Cleaner for +",
+      "articleTitle": "Shark Cordless Pet Stick Vacuum Cleaner for $160 + free shipping",
+      "url": "https://www.dealnews.com/products/Shark/Shark-Cordless-Pet-Stick-Vacuum-Cleaner/566629.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 160.0,
+      "description": "Amazon offers the Shark Cordless Pet Stick Vacuum Cleaner for $159.99. That's its best-ever price. Shipping is free. Buy Now at Amazon Features Up to 40 minutes of cordless runtime on a single charge Converts to a handheld vacuum HEPA filtration Self-cleaning brushroll",
+      "published": "2026-12-01T01:30:55+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 160.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "8fe98787bbc37c751f6f",
+      "title": "Alienware Core 5 210H 15.3\" Gaming Laptop w/ RTX 5050 for +",
+      "productTitle": "Alienware Core 5 210H 15.3\" Gaming Laptop w/ RTX 5050 for +",
+      "articleTitle": "Alienware Core 5 210H 15.3\" Gaming Laptop w/ RTX 5050 for $899 + free shipping",
+      "url": "https://www.dealnews.com/Alienware-Core-5-210-H-15-3-Gaming-Laptop-w-RTX-5050-for-899-free-shipping/22450836.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 899.0,
+      "description": "Walmart offers the Alienware Core 5 210H 15.3\" Gaming Laptop with RTX 5050 for $899, down from $1700. Shipping is free. Buy Now at Walmart Features Intel Core 5 210H processor 15.3\" 1920x1200 WUXGA display 16GB RAM & 512GB SSD NVIDIA GeForce RTX 5050 8GB graphics Windows 11 Home",
+      "published": "2026-12-01T01:07:10+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 899.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "1dbfe08b211b180e0465",
+      "title": "Garmin Instinct 3 Solar 50mm GPS Smartwatch for +",
+      "productTitle": "Garmin Instinct 3 Solar 50mm GPS Smartwatch for +",
+      "articleTitle": "Garmin Instinct 3 Solar 50mm GPS Smartwatch for $290 + free shipping",
+      "url": "https://www.dealnews.com/products/Garmin/Garmin-Instinct-3-Solar-50-mm-GPS-Smartwatch/566622.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 290.0,
+      "description": "At Amazon, this Garmin Instinct 3 Solar smartwatch is $160 off and matches its Amazon all-time low of $290. Pricing is also below its 90-day Amazon average of $360. Shipping is free. Buy Now at Amazon Features 1.1\" sunlight-visible display with solar charging lens Battery lasts up to 40 days in smartwatch mode Multi-band GPS, compass, and barometri",
+      "published": "2026-12-01T00:39:05+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 290.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "60fb6fd0f8a0cf938a90",
+      "title": "Under Armour Men's Charged Assert 10 Running Shoes for +",
+      "productTitle": "Under Armour Men's Charged Assert 10 Running Shoes for +",
+      "articleTitle": "Under Armour Men's Charged Assert 10 Running Shoes for $24 + free shipping",
+      "url": "https://www.dealnews.com/Under-Armour-Mens-Charged-Assert-10-Running-Shoes-for-24-free-shipping/22450470.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Clothing",
+      "price": 24.0,
+      "description": "With promo codes \"CYBER\" and \"EXTRA20\", these Under Armour Charged Assert 10 running shoes are $51 off. That price is below the shoe's Amazon all-time low of $38 and $6 below the Black Friday price. Shipping is free. Offer ends December 5. Buy Now at Under Armour",
+      "published": "2026-11-30T19:06:04+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 24.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "a7b4ad0ffec6e830a91c",
+      "title": "Welax S3 Pro Ergonomic Office Chair for +",
+      "productTitle": "Welax S3 Pro Ergonomic Office Chair for +",
+      "articleTitle": "Welax S3 Pro Ergonomic Office Chair for $180 + free shipping",
+      "url": "https://www.dealnews.com/Welax-S3-Pro-Ergonomic-Office-Chair-for-180-free-shipping/22430946.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Furniture",
+      "price": 180.0,
+      "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
+      "published": "2026-11-30T16:00:00+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 180.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "162162393a7ccfce101a",
+      "title": "Shokz OpenRun Pro 2 Bone Conduction Open-Ear Wireless Headphones for +",
+      "productTitle": "Shokz OpenRun Pro 2 Bone Conduction Open-Ear Wireless Headphones for +",
+      "articleTitle": "Shokz OpenRun Pro 2 Bone Conduction Open-Ear Wireless Headphones for $120 + free shipping",
+      "url": "https://www.dealnews.com/Shokz-Open-Run-Pro-2-Bone-Conduction-Open-Ear-Wireless-Headphones-for-120-free-shipping/22450078.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Electronics",
+      "price": 120.0,
+      "description": "The Amazon exclusive Rose Gold Gift Edition of the Shokz OpenRun Pro 2 is 40% off the $200 regular price and ships in a premium gift box. The open-ear design leaves ambient sound audible during runs and rides. Shipping is free. Buy Now at Amazon Features Bone conduction & air conduction dual drivers Up to 12 hours of battery life Open-ear design ke",
+      "published": "2026-11-30T15:45:31+00:00",
+      "firstSeen": "2026-12-01T05:52:56.609477+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
+      "history": [
+        {
+          "date": "2026-12-01T05:52:56.609477+00:00",
+          "price": 120.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "51289591282eb7034d8e",
       "title": "Hbada E3 Pro 2026 Edition Ergonomic Office Chair for +",
@@ -293,7 +741,7 @@
       "description": "At Amazon, get the Nintendo Switch 2 Mario Kart World Bundle for $499. It's the best deal we've seen for this bundle The bundle adds the Mario Kart World digital game and a 3-month Nintendo Switch Online membership to the console. Shipping is free. Buy Now at Amazon",
       "published": "2026-11-30T10:06:29+00:00",
       "firstSeen": "2026-11-30T13:56:25.317717+00:00",
-      "updated": "2026-11-30T13:56:25.317717+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
       "history": [
         {
           "date": "2026-11-30T13:56:25.317717+00:00",
@@ -3345,7 +3793,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-11-30T13:56:25.317717+00:00",
+      "updated": "2026-12-01T05:52:56.609477+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -7447,33 +7895,32 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 5,
-      "checked": "2026-11-30T13:56:25.317717+00:00",
-      "total": 48,
+      "count": 8,
+      "checked": "2026-12-01T05:52:56.609477+00:00",
+      "total": 50,
       "skipped": {
-        "article_or_roundup": 19,
-        "unrecognized_product": 23,
+        "unrecognized_product": 32,
+        "article_or_roundup": 9,
         "multiple_prices": 1
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 3,
-      "checked": "2026-11-30T13:56:25.317717+00:00",
+      "count": 5,
+      "checked": "2026-12-01T05:52:56.609477+00:00",
       "total": 42,
       "skipped": {
         "unrecognized_product": 23,
-        "article_or_roundup": 16
+        "article_or_roundup": 14
       }
     },
     "Slickdeals": {
       "ok": true,
       "count": 5,
-      "checked": "2026-11-30T13:56:25.317717+00:00",
+      "checked": "2026-12-01T05:52:56.609477+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 19,
-        "article_or_roundup": 1
+        "unrecognized_product": 20
       }
     }
   },
