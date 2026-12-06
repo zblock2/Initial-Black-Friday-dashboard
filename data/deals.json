@@ -1,6 +1,146 @@
 {
-  "generatedAt": "2026-12-06T07:48:45.273004+00:00",
+  "generatedAt": "2026-12-06T17:58:25.303560+00:00",
   "deals": [
+    {
+      "id": "6d86a8bdb537e4973c7e",
+      "title": "LG Partner (Select Areas): 77\" C6H OLED evo 4K TV + 27\" G5 FHD 200Hz Monitor + Free Delivery",
+      "productTitle": "LG Partner (Select Areas): 77\" C6H OLED evo 4K TV + 27\" G5 FHD 200Hz Monitor + Free Delivery",
+      "articleTitle": "LG Partner (Select Areas): 77\" C6H OLED evo 4K TV + 27\" G5 FHD 200Hz Monitor $1620 + Free Delivery",
+      "url": "https://slickdeals.net/f/20471088-lg-77-c6h-oled-tv-tv-wall-mount-professional-mounting-service-27-inch-gaming-monitor-1620?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1620.0,
+      "description": "LG Partner Store has for *LG Partner Members* (check eligibility) *in Select Locations: 77\" LG C6H Class OLED evo AI 4K Smart TV* (OLED77C6HUP, 2026) + *27\" LG UltraGear G5 IPS FHD 200Hz 1ms NVIDIA...",
+      "published": "2026-12-06T17:09:59+00:00",
+      "firstSeen": "2026-12-06T17:58:25.303560+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
+      "history": [
+        {
+          "date": "2026-12-06T17:58:25.303560+00:00",
+          "price": 1620.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "7b37a52fc9c61379fb39",
+      "title": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone",
+      "productTitle": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone",
+      "articleTitle": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone $11",
+      "url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 11.0,
+      "description": "Jesse‑US via Amazon [amazon.com] has *Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods (Black)* on sale for $21.99 - 50% off when you apply promo code L72GKVOX at...",
+      "published": "2026-12-06T16:47:16+00:00",
+      "firstSeen": "2026-12-04T04:30:32.294542+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
+      "history": [
+        {
+          "date": "2026-12-04T04:30:32.294542+00:00",
+          "price": 11.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "3-IN-1",
+      "group": "3-IN-1",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "cf4ed4388bcdd5bcf54e",
+      "title": "Pudolla Men's Fleece-Lined Lightweight Water-Resistant Softshell Jacket (Various) + Free S&H",
+      "productTitle": "Pudolla Men's Fleece-Lined Lightweight Water-Resistant Softshell Jacket (Various) + Free S&H",
+      "articleTitle": "Pudolla Men's Fleece-Lined Lightweight Water-Resistant Softshell Jacket (Various) $27.75 + Free S&H",
+      "url": "https://slickdeals.net/f/20462721-pudolla-men-s-fleece-lined-lightweight-water-resistant-softshell-jacket-various-27-72-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 27.75,
+      "description": "Pudolla Sports via Amazon [amazon.com] has *Pudolla Men's Fleece-Lined Lightweight Water-Resistant Softshell Jacket (various colors & sizese)* on sale for $46.99 - $19.27 off when you apply promo...",
+      "published": "2026-12-06T16:35:11+00:00",
+      "firstSeen": "2026-12-06T17:58:25.303560+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
+      "history": [
+        {
+          "date": "2026-12-06T17:58:25.303560+00:00",
+          "price": 27.75,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "2e1bd0ae5ee3bfe126a1",
+      "title": "The North Face Vault 27L Laptop Backpack (Khaki Stone/TNF Black) + Free S&H",
+      "productTitle": "The North Face Vault 27L Laptop Backpack (Khaki Stone/TNF Black) + Free S&H",
+      "articleTitle": "The North Face Vault 27L Laptop Backpack (Khaki Stone/TNF Black) $36.55 + Free S&H",
+      "url": "https://slickdeals.net/f/20486472-the-north-face-vault-27l-laptop-backpack-khaki-stone-tnf-black-36-56-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 36.55,
+      "description": "Amazon [amazon.com] has *The North Face Vault 27L Laptop Backpack (Khaki Stone/TNF Black)* on sale for $58.34 - $21.78 off when you 'clip' the coupon on product page [amazon.com] = *$36.56*....",
+      "published": "2026-12-06T16:25:18+00:00",
+      "firstSeen": "2026-12-06T17:58:25.303560+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
+      "history": [
+        {
+          "date": "2026-12-06T17:58:25.303560+00:00",
+          "price": 36.55,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "5a1267422d6f75ec3a7c",
+      "title": "Open Box-Good: HP OmniBook X Flip: 16\" 2K OLED Touch, Core Ultra 5 325, 16GB RAM 512GB SSD + Free Pickup",
+      "productTitle": "Open Box-Good: HP OmniBook X Flip: 16\" 2K OLED Touch, Core Ultra 5 325, 16GB RAM 512GB SSD + Free Pickup",
+      "articleTitle": "Open Box-Good: HP OmniBook X Flip: 16\" 2K OLED Touch, Core Ultra 5 325, 16GB RAM $390 512GB SSD + Free Pickup",
+      "url": "https://slickdeals.net/f/20486535-open-box-good-hp-omnibook-x-flip-16-2k-oled-touch-core-ultra-5-325-16gb-ram-390-512gb-ssd-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 390.0,
+      "description": "New is on sale for $749.99 but Open Boxes are available from $374.99 - YMMV Good & Fair condition will be with store p/u only, if excellent is available for you it will include free shipping. ...",
+      "published": "2026-12-06T16:08:26+00:00",
+      "firstSeen": "2026-12-06T17:58:25.303560+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
+      "history": [
+        {
+          "date": "2026-12-06T17:58:25.303560+00:00",
+          "price": 390.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "c5df1e2f264bf1a75301",
       "title": "ASUS VivoBook S16 Laptop: 16\" FHD+ OLED, Core Ultra 7 355, 16GB DDR5, 512GB SSD + Free S&H",
@@ -545,7 +685,7 @@
       "description": "This Gildan Adult Heavy Cotton T-Shirt 3-Pack, in Dark Heather or White, is $10 at Amazon, 48% off. The price is below its 90-day average of $13. Prime members get free shipping. Buy Now at Amazon",
       "published": "2026-12-05T13:14:52+00:00",
       "firstSeen": "2026-12-05T18:08:26.243851+00:00",
-      "updated": "2026-12-06T07:48:45.273004+00:00",
+      "updated": "2026-12-06T17:58:25.303560+00:00",
       "history": [
         {
           "date": "2026-12-05T18:08:26.243851+00:00",
@@ -1483,34 +1623,6 @@
       "matchConfidence": "medium",
       "model": "",
       "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "7b37a52fc9c61379fb39",
-      "title": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone",
-      "productTitle": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone",
-      "articleTitle": "15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone $11",
-      "url": "https://slickdeals.net/f/20468241-ouotoo-3-in-1-magsafe-wireless-charging-station-for-iphone-apple-watch-airpods-black-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Electronics",
-      "price": 11.0,
-      "description": "Jesse‑US via Amazon has *15W Max Ouotoo 3-in-1 MagSafe Wireless Charging Station for iPhone, Apple Watch & AirPods* (Black, Y888) on sale for $21.99 - $11 (50%) when you apply promo code L72GKVOX at...",
-      "published": "2026-12-04T01:17:14+00:00",
-      "firstSeen": "2026-12-04T04:30:32.294542+00:00",
-      "updated": "2026-12-04T04:30:32.294542+00:00",
-      "history": [
-        {
-          "date": "2026-12-04T04:30:32.294542+00:00",
-          "price": 11.0,
-          "retailer": "Slickdeals"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "3-IN-1",
-      "group": "3-IN-1",
       "linkType": "deal_article"
     },
     {
@@ -10051,32 +10163,33 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 1,
-      "checked": "2026-12-06T07:48:45.273004+00:00",
-      "total": 47,
+      "count": 0,
+      "checked": "2026-12-06T17:58:25.303560+00:00",
+      "total": 42,
       "skipped": {
-        "unrecognized_product": 30,
-        "multiple_prices": 1,
-        "article_or_roundup": 15
+        "unrecognized_product": 22,
+        "article_or_roundup": 19,
+        "general_promotion": 1
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 2,
-      "checked": "2026-12-06T07:48:45.273004+00:00",
+      "count": 1,
+      "checked": "2026-12-06T17:58:25.303560+00:00",
       "total": 42,
       "skipped": {
-        "article_or_roundup": 11,
-        "unrecognized_product": 29
+        "article_or_roundup": 13,
+        "unrecognized_product": 28
       }
     },
     "Slickdeals": {
       "ok": true,
-      "count": 3,
-      "checked": "2026-12-06T07:48:45.273004+00:00",
+      "count": 5,
+      "checked": "2026-12-06T17:58:25.303560+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 22
+        "unrecognized_product": 17,
+        "multiple_prices": 3
       }
     }
   },
