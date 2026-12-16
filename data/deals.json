@@ -1,6 +1,319 @@
 {
-  "generatedAt": "2026-12-16T08:40:50.122373+00:00",
+  "generatedAt": "2026-12-16T19:30:07.624733+00:00",
   "deals": [
+    {
+      "id": "70723d9bf96ee0eb6a04",
+      "title": "Nike Men's New York Giants Cam Skattebo Name & Number T-Shirt for in cart + shipping varies",
+      "productTitle": "Nike Men's New York Giants Cam Skattebo Name & Number T-Shirt for in cart + shipping varies",
+      "articleTitle": "Nike Men's New York Giants Cam Skattebo Name & Number T-Shirt for $32 in cart + shipping varies",
+      "url": "https://www.dealnews.com/Nike-Mens-New-York-Giants-Cam-Skattebo-Name-Number-T-Shirt-for-32-in-cart-shipping-varies/22508945.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 32.0,
+      "description": "At NFL Shop, this Nike Cam Skattebo New York Giants tee starts at $32 in cart. That's a $50 savings. It's expected to arrive in time for Christmas. Buy Now at NFL Shop Features Lightweight cotton construction Screen-printed name and number graphics Mesh detailing on the numbers for a jersey look Standard fit Available in sizes S to 2XL 90-day retur",
+      "published": "2026-12-16T19:23:47+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 32.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c9738f5e76dea0948ab0",
+      "title": "Refurb: Dyson V11 Outsize Cordless Vacuum Cleaner (Red) + Free S&H",
+      "productTitle": "Refurb: Dyson V11 Outsize Cordless Vacuum Cleaner (Red) + Free S&H",
+      "articleTitle": "Refurb: Dyson V11 Outsize Cordless Vacuum Cleaner (Red) $200 + Free S&H",
+      "url": "https://slickdeals.net/f/20540301-dyson-v11-outsize-cordless-vacuum-cleaner-cert-refurb-free-2yr-wrnty-199-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Home & Garden",
+      "price": 200.0,
+      "description": "https://www.ebay.com/itm/277946898910 dysonofficial @ ebay has V11 Outsize Cordless Vacuum Cleaner | Certified Refurbished on sale for $249.99 - $50 off when you apply promo code SHOPGIFTS20 at...",
+      "published": "2026-12-16T19:19:25+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 200.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "a1fb2bd33f0fb5bd0ec9",
+      "title": "Samsung ViewFinity S7 S70D 27\" 4K Monitor for +",
+      "productTitle": "Samsung ViewFinity S7 S70D 27\" 4K Monitor for +",
+      "articleTitle": "Samsung ViewFinity S7 S70D 27\" 4K Monitor for $149 + free shipping",
+      "url": "https://www.dealnews.com/products/Samsung/Samsung-View-Finity-S7-S70-D-27-4-K-Monitor/573114.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 149.0,
+      "description": "Walmart offers the Samsung ViewFinity S7 S70D 27\" 4K Monitor for $149. That's a $101 savings. Shipping is free. Buy Now at Walmart Features 27\" 3840x2160 4K UHD display HDR10 HDMI, DisplayPort, USB-A, and USB-B ports",
+      "published": "2026-12-16T19:10:04+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 149.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "b2901b4f6dbfe6039289",
+      "title": "roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction + Free S&H",
+      "productTitle": "roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction + Free S&H",
+      "articleTitle": "roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction $850 + Free S&H",
+      "url": "https://slickdeals.net/f/20529057-roborock-qrevo-edge-3-pro-robot-vacuum-mop-w-36-000-pa-suction-849-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Home & Garden",
+      "price": 850.0,
+      "description": "Roborock Technology Co. Ltd via Amazon has *roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction* on sale for *$849.99*. *Shipping is free*. Thanks Deal Hunter *htp182* for sharing...",
+      "published": "2026-12-16T19:07:56+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 850.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "5a26c3131d79c3cd5246",
+      "title": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for +",
+      "productTitle": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for +",
+      "articleTitle": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for $160 + free shipping",
+      "url": "https://www.dealnews.com/products/Sansui/Sansui-27-1440-p-HDR-IPS-240-Hz-Free-Sync-Monitor/481936.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 160.0,
+      "description": "This Sansui 27\" gaming monitor is $100 off at Amazon. The $160 price is $10 under our mention from last week and is the all-time low in Keepa's price history. The 1440p IPS screen runs up to 280Hz over DisplayPort and supports FreeSync Premium. Shipping is free. Buy Now at Amazon Features 2560x1440 (1440p) native resolution HDR10 240Hz refresh rate",
+      "published": "2026-12-16T18:56:25+00:00",
+      "firstSeen": "2026-12-09T21:18:18.079811+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-09T21:18:18.079811+00:00",
+          "price": 170.0,
+          "retailer": "DealNews"
+        },
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 160.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "faac550687e4640197a2",
+      "title": "Apple Mac Studio w/ 3 Year AppleCare+: M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD + Free S&H",
+      "productTitle": "Apple Mac Studio w/ 3 Year AppleCare+: M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD + Free S&H",
+      "articleTitle": "Apple Mac Studio w/ 3 Year AppleCare+: M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD $1999 + Free S&H",
+      "url": "https://slickdeals.net/f/20538696-apple-mac-studio-w-3-year-applecare-plan-m4-max-14-core-cpu-36gb-ram-512gb-ssd-1999-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1999.0,
+      "description": "B&H Photo Video [bhphotovideo.com] has *Apple Mac Studio w/ 3 Year AppleCare+ Plan (M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD)* on sale for *$1999*. *Shipping is free.*",
+      "published": "2026-12-16T18:55:22+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 1999.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "14-CORE",
+      "group": "14-CORE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "14e271a723e7999a1b6f",
+      "title": "Men's 12V 5-Zone Heated Down Jacket for +",
+      "productTitle": "Men's 12V 5-Zone Heated Down Jacket for +",
+      "articleTitle": "Men's 12V 5-Zone Heated Down Jacket for $66 + free shipping",
+      "url": "https://www.dealnews.com/Mens-12-V-5-Zone-Heated-Down-Jacket-for-66-free-shipping/22486126.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 66.0,
+      "description": "Built for anyone working or standing around outside in cold weather, this jacket runs five heating zones off a 12V battery pack to keep your core and pockets warm beyond what down alone provides, and it's currently $44 off the $110 list price on Amazon. Apply coupon code \"6SBFT4YZ\" for a total savings of $44. Buy Now at Amazon Features Waterproof s",
+      "published": "2026-12-16T18:26:39+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 66.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "5-ZONE",
+      "group": "5-ZONE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "025b5efa4e9f3710a589",
+      "title": "Refurb: 15.6\" Acer PM161Q 1920x1080 250Nit 60Hz 5ms Portable Monitor + Free S&H",
+      "productTitle": "Refurb: 15.6\" Acer PM161Q 1920x1080 250Nit 60Hz 5ms Portable Monitor + Free S&H",
+      "articleTitle": "Refurb: 15.6\" Acer PM161Q 1920x1080 250Nit 60Hz 5ms Portable Monitor $40.55 + Free S&H",
+      "url": "https://slickdeals.net/f/20536737-certified-refurbished-acer-pm161q-15-6-1920x1080-60hz-250nit-5ms-fhd-portable-monitor-ips-39-05?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 40.55,
+      "description": "Acer via eBay has *Certified Refurbished: Acer PM161Q 15.6\" 1920x1080 60Hz 250Nit 5ms FHD Portable Monitor IPS *for *$39.05* after coupon *NICEFIND10 * Shipping is Free &* Includes a 1-year...",
+      "published": "2026-12-16T17:53:49+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 40.55,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "PM161Q",
+      "group": "PM161Q",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "8bc12333a9360948da98",
+      "title": "ASUS ROG Desktop: Ryzen 9 9950X3D, RX 9070 XT 16GB, 64GB DDR5, 2TB SSD + Free S&H",
+      "productTitle": "ASUS ROG Desktop: Ryzen 9 9950X3D, RX 9070 XT 16GB, 64GB DDR5, 2TB SSD + Free S&H",
+      "articleTitle": "ASUS ROG Desktop: Ryzen 9 9950X3D, RX 9070 XT 16GB, 64GB DDR5, 2TB SSD $2800 + Free S&H",
+      "url": "https://slickdeals.net/f/20540502-asus-rog-gaming-desktop-ryzen-9-9950x3d-rx-9070-xt-16gb-64gb-ddr5-2tb-ssd-2799-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 2800.0,
+      "description": "Price matches the previous popular FP deal. Key Features:[list][*]4.3 GHz AMD Ryzen 9 9950X3D 16-Core[*]64GB DDR5 RAM[*]2TB M.2 NVMe PCIe 4.0 SSD[*]AMD Radeon RX 9070 XT (16GB GDDR6)",
+      "published": "2026-12-16T17:32:34+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 2800.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "9950X3D",
+      "group": "9950X3D",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f8b0cc8c9861c9de313d",
+      "title": "Certified Open Box: 65\" LG C6 4K OLED evo AI Smart TV (2026) + Free S&H",
+      "productTitle": "Certified Open Box: 65\" LG C6 4K OLED evo AI Smart TV (2026) + Free S&H",
+      "articleTitle": "Certified Open Box: 65\" LG C6 4K OLED evo AI Smart TV (2026) $1076 + Free S&H",
+      "url": "https://slickdeals.net/f/20536539-cert-open-box-65-lg-oled-evo-ai-c6-4k-smart-tv-oled65c6pua-1076-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1076.0,
+      "description": "BuyDig via eBay [ebay.com] has *Certified Open Box 65\" LG OLED evo AI C6 4K Smart TV (OLED65C6PUA)* on sale for $1345 - 20% off when you apply promo code SHOPGIFTS20 at checkout = *$1076. Shipping is...",
+      "published": "2026-12-16T17:20:49+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 1076.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "6f7ec3e3c8520bed5695",
+      "title": "Lee Men's Spencer Sneaker Boots for +",
+      "productTitle": "Lee Men's Spencer Sneaker Boots for +",
+      "articleTitle": "Lee Men's Spencer Sneaker Boots for $25 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Lee-Mens-Spencer-Sneaker-Boots-for-25-free-shipping-w-Prime/22508626.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Clothing",
+      "price": 25.0,
+      "description": "At Amazon, get these Lee Men's Spencer Sneaker Boots for $25. It's the best price Amazon has charged for these boots. Shipping is free for Prime members. Buy Now at Amazon Features Men's sneaker boot style Available in half and whole sizes from 3 to 13",
+      "published": "2026-12-16T15:05:07+00:00",
+      "firstSeen": "2026-12-16T19:30:07.624733+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
+      "history": [
+        {
+          "date": "2026-12-16T19:30:07.624733+00:00",
+          "price": 25.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "0c7c6cbe89cc9839210c",
       "title": "Wearlizer Christmas Engraved Two-Tone Silicone Apple Watch Band (various colors) From & More",
@@ -293,7 +606,7 @@
       "description": "At Samsung, the Galaxy Watch Ultra2 LTE smartwatch is $270 off. You'd pay $630 at Best Buy. The titanium case is rated for water resistance up to 328 feet, and the watch connects over LTE or Wi-Fi. Shipping is free. Offer ends December 27. Buy Now at Samsung Features Titanium case with a 1.9\" watch face Works over LTE or Wi-Fi Water resistant to 10",
       "published": "2026-12-15T22:46:07+00:00",
       "firstSeen": "2026-12-16T08:40:50.122373+00:00",
-      "updated": "2026-12-16T08:40:50.122373+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
       "history": [
         {
           "date": "2026-12-16T08:40:50.122373+00:00",
@@ -461,7 +774,7 @@
       "description": "This Amazon Basics 145-piece mechanic's socket tool set is $42, down from $63. That's the all-time low at Amazon. It has metric sockets in 1/4\" and 3/8\" drive sizes, plus hex keys and screwdriver bits, all in a storage case. Shipping is free. Buy Now at Amazon Features 145 pieces including sockets, hex keys, and screwdriver bits Metric sockets in 1",
       "published": "2026-12-15T15:17:26+00:00",
       "firstSeen": "2026-12-16T08:40:50.122373+00:00",
-      "updated": "2026-12-16T08:40:50.122373+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
       "history": [
         {
           "date": "2026-12-16T08:40:50.122373+00:00",
@@ -2599,34 +2912,6 @@
         {
           "date": "2026-12-04T14:59:52.581954+00:00",
           "price": 150.0,
-          "retailer": "DealNews"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "5a26c3131d79c3cd5246",
-      "title": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for +",
-      "productTitle": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for +",
-      "articleTitle": "Sansui 27\" 1440p HDR IPS 240Hz FreeSync Monitor for $170 + free shipping",
-      "url": "https://www.dealnews.com/products/Sansui/Sansui-27-1440-p-HDR-IPS-240-Hz-Free-Sync-Monitor/481936.html?iref=rss",
-      "source": "DealNews",
-      "category": "Electronics",
-      "price": 170.0,
-      "description": "Amazon drops this Sansui 27\" gaming monitor to $170, down from $260. That price matches the lowest new price tracked on Amazon. The IPS panel runs at 2560 x 1440 with up to 280Hz over DisplayPort. Shipping is free. Buy Now at Amazon Features 2560x1440 (1440p) native resolution HDR10 240Hz refresh rate w/ AMD FreeSync 2 USB ports 2 DisplayPort & 2 H",
-      "published": "2026-12-09T20:00:40+00:00",
-      "firstSeen": "2026-12-09T21:18:18.079811+00:00",
-      "updated": "2026-12-09T21:18:18.079811+00:00",
-      "history": [
-        {
-          "date": "2026-12-09T21:18:18.079811+00:00",
-          "price": 170.0,
           "retailer": "DealNews"
         }
       ],
@@ -7180,7 +7465,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-16T08:40:50.122373+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -10568,7 +10853,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-16T08:40:50.122373+00:00",
+      "updated": "2026-12-16T19:30:07.624733+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -14642,34 +14927,31 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 6,
-      "checked": "2026-12-16T08:40:50.122373+00:00",
-      "total": 50,
+      "count": 4,
+      "checked": "2026-12-16T19:30:07.624733+00:00",
+      "total": 49,
       "skipped": {
-        "multiple_prices": 5,
-        "unrecognized_product": 36,
-        "article_or_roundup": 2,
-        "general_promotion": 1
+        "unrecognized_product": 32,
+        "multiple_prices": 2,
+        "article_or_roundup": 11
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 7,
-      "checked": "2026-12-16T08:40:50.122373+00:00",
-      "total": 47,
+      "count": 5,
+      "checked": "2026-12-16T19:30:07.624733+00:00",
+      "total": 42,
       "skipped": {
-        "unrecognized_product": 31,
-        "article_or_roundup": 8,
-        "multiple_prices": 1
+        "unrecognized_product": 30,
+        "article_or_roundup": 7
       }
     },
     "Slickdeals": {
       "ok": true,
-      "count": 5,
-      "checked": "2026-12-16T08:40:50.122373+00:00",
+      "count": 6,
+      "checked": "2026-12-16T19:30:07.624733+00:00",
       "total": 25,
       "skipped": {
-        "multiple_prices": 1,
         "unrecognized_product": 19
       }
     }
