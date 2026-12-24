@@ -1,6 +1,286 @@
 {
-  "generatedAt": "2026-12-23T19:06:10.100188+00:00",
+  "generatedAt": "2026-12-24T01:33:05.546147+00:00",
   "deals": [
+    {
+      "id": "04418cdbd2dd00913d30",
+      "title": "Energy Connoisseur CB-10 Bookshelf Speakers (Pair) + Free S&H",
+      "productTitle": "Energy Connoisseur CB-10 Bookshelf Speakers (Pair) + Free S&H",
+      "articleTitle": "Energy Connoisseur CB-10 Bookshelf Speakers (Pair) $69 + Free S&H",
+      "url": "https://slickdeals.net/f/20579844-pair-energy-connoisseur-cb-10-bookshelf-speakers-69-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Furniture",
+      "price": 69.0,
+      "description": "deal [adorama.com] *$69 + Free S/H* w/ code *JHCE9926*",
+      "published": "2026-12-24T01:13:18+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 69.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "7b8c3499967bdb1d9465",
+      "title": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock + Free S&H",
+      "productTitle": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock + Free S&H",
+      "articleTitle": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
+      "url": "https://slickdeals.net/f/20580204-refurb-roborock-qx-revo-robot-vacuum-mop-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Home & Garden",
+      "price": 180.0,
+      "description": "deal [ebay.com] *$180 + Free S/H* * Includes 1-Year Allstate Warranty!",
+      "published": "2026-12-24T00:29:10+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 180.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "bd1b5dcc0ac0cdb2721b",
+      "title": "5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks + Free S&H",
+      "productTitle": "5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks + Free S&H",
+      "articleTitle": "5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks $36 + Free S&H",
+      "url": "https://slickdeals.net/f/20548689-workpro-5-tier-30-x-14-x-60-metal-shelving-unit-w-hooks-750-lb-capacity-35-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Home & Garden",
+      "price": 36.0,
+      "description": "GREAT STAR USA Direct via Walmart [walmart.com] has *WorkPro 5-Tier 30\" x 14\" x 60\" Metal Shelving Unit w/ Hooks (750-Lb Capacity)* on sale for *$35.99*. Shipping is free w/ Walmart+ ($1 trial...",
+      "published": "2026-12-24T00:23:24+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 36.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "5-TIER",
+      "group": "5-TIER",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "25d8dcd83117cdc175f5",
+      "title": "Energizer 10000mAh 22.5W Magnetic Wireless Power Bank w/ Apple Watch Charger + Free S&H",
+      "productTitle": "Energizer 10000mAh 22.5W Magnetic Wireless Power Bank w/ Apple Watch Charger + Free S&H",
+      "articleTitle": "Energizer 10000mAh 22.5W Magnetic Wireless Power Bank w/ Apple Watch Charger $25 + Free S&H",
+      "url": "https://slickdeals.net/f/20577396-24-99-energizer-10-000mah-22-5w-magnetic-power-bank-w-apple-watch-charger-built-in-usb-c-cables-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 25.0,
+      "description": "Best Buy has Energizer - 10,000mAh 22.5W Magnetic Wireless Qi/Qi2.0/MagSafe PowerBank, OLED Display, Apple Watch Charger, 2 Built in USB-C Cables - White for $24.99. ...",
+      "published": "2026-12-23T23:59:20+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 25.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "10000MAH",
+      "group": "10000MAH",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "bfa77e59ae9372f820c1",
+      "title": "EUMADOVE iPhone 17 Pro Translucent Matte Case (2 Colors) from",
+      "productTitle": "EUMADOVE iPhone 17 Pro Translucent Matte Case (2 Colors) from",
+      "articleTitle": "EUMADOVE iPhone 17 Pro Translucent Matte Case (2 Colors) from $2.99",
+      "url": "https://slickdeals.net/f/20580393-eumadove-iphone-17-pro-translucent-matte-case-2-colors-from-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 2.99,
+      "description": "EUMADOVE US via Amazon [amazon.com] has *iPhone 17/18 Pro Translucent Matte Case (Various Colors)* on sale from *$1.11*. Shipping is free w/ Prime or on orders $35+. *NLA* *Available Deals:*...",
+      "published": "2026-12-23T23:31:59+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 2.99,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "461982a1744f1de84137",
+      "title": "Pony Jorgensen Cabinet Claw 2-Pack for +",
+      "productTitle": "Pony Jorgensen Cabinet Claw 2-Pack for +",
+      "articleTitle": "Pony Jorgensen Cabinet Claw 2-Pack for $22 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/products/Pony-Clamps/Pony-Jorgensen-Cabinet-Claw-2-Pack/575737.html?iref=rss",
+      "source": "DealNews",
+      "category": "Furniture",
+      "price": 22.0,
+      "description": "Woot offers the Pony Jorgensen Cabinet Claw 2-Pack for $21.59. That's a $4 low. Shipping is free for Prime members. Deal ends January 4th. Buy Now at Woot! An Amazon Company Features Fits face frame stiles from 1.5\" to 2\" wide 4\" maximum opening capacity 650-lb. maximum load",
+      "published": "2026-12-23T21:44:42+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 22.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "2-PACK",
+      "group": "2-PACK",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "92c7e273614df69d49b6",
+      "title": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for +",
+      "productTitle": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for +",
+      "articleTitle": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for $135 + free shipping",
+      "url": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 135.0,
+      "description": "With promo code \"NICEFIND10\", this open-box Samsung Viewfinity S5 monitor drops to $134.99. That's $112 under the cost of a factory-sealed unit. Shipping is free. Deal ends December 31. Buy Now at eBay Features 34\" 3440 x 1440 curved ultrawide display HDMI & DisplayPort",
+      "published": "2026-12-23T20:56:58+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 135.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ccdb64d84594b44889d7",
+      "title": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for +",
+      "productTitle": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for +",
+      "articleTitle": "Open-Box Samsung Viewfinity S5 34\" Ultrawide QHD Curved Monitor for $135 + free shipping",
+      "url": "https://www.dealnews.com/products/Samsung/Samsung-Viewfinity-S5-34-Ultrawide-QHD-Curved-Monitor/575723.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Electronics",
+      "price": 135.0,
+      "description": "With promo code \"NICEFIND10\", this open-box Samsung Viewfinity S5 monitor drops to $134.99. That's $112 under the cost of a factory-sealed unit. Shipping is free. Deal ends December 31. Buy Now at eBay Features 34\" 3440 x 1440 curved ultrawide display HDMI & DisplayPort",
+      "published": "2026-12-23T20:56:58+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 135.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f1617c5df1878f9595bd",
+      "title": "Samsung Galaxy Tab S10 FE 128GB Android Tablet for +",
+      "productTitle": "Samsung Galaxy Tab S10 FE 128GB Android Tablet for +",
+      "articleTitle": "Samsung Galaxy Tab S10 FE 128GB Android Tablet for $350 + free shipping",
+      "url": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Tab-S10-FE-128-GB-Android-Tablet/493512.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 350.0,
+      "description": "This Samsung Galaxy Tab S10 FE tablet is $200 off the regular price at Amazon. The $349.99 price is also $108 below its 90-day average. The tablet has a 90Hz display, a microSD card slot, and a water resistant body. Shipping is free. Buy Now at Amazon Features 10.9\" 2304x1440 display S Pen Up to 20-hour battery life",
+      "published": "2026-12-23T20:28:55+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 350.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "08516772b696a4a4c3a1",
+      "title": "WorkPro 28\" Wall-Mounted Garage Storage Cabinet for +",
+      "productTitle": "WorkPro 28\" Wall-Mounted Garage Storage Cabinet for +",
+      "articleTitle": "WorkPro 28\" Wall-Mounted Garage Storage Cabinet for $52 + free shipping",
+      "url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-28-Wall-Mounted-Garage-Storage-Cabinet/575708.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Furniture",
+      "price": 52.0,
+      "description": "With promo code \"VIPDEC2026SAVE8\", this WorkPro wall garage cabinet drops to $51.52 at eBay. That's a $147 low. Shipping is free. Deal ends January 3rd. Buy Now at eBay Features One adjustable shelf with an 80-lb. weight capacity",
+      "published": "2026-12-23T20:28:44+00:00",
+      "firstSeen": "2026-12-24T01:33:05.546147+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
+      "history": [
+        {
+          "date": "2026-12-24T01:33:05.546147+00:00",
+          "price": 52.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "a060595b90a13d59d68d",
       "title": "Mooka True HEPA Air Purifier for +",
@@ -326,7 +606,7 @@
       "description": "This Novilla AiryFlow king size mattress is $137 off at Amazon. The price matches its all-time low on Amazon. The 14\" mattress uses medium-firm memory foam with cooling gel and a graphene-infused cover, and it weighs 87 lb. A 100-night trial and 10-year protection are included. Shipping is free. Deal expires December 31 at 3 am ET. Buy Now at Amazo",
       "published": "2026-12-23T14:22:31+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -354,7 +634,7 @@
       "description": "Today only, this bella PRO 4-qt. touchscreen air fryer is $40 off at Best Buy. At $30, it is below the $38 all-time low price at Amazon and matches Best Buy's best price. The basket holds up to 3.3 lbs. of food, and the nonstick coating is made without PFAS, PFOA, or PTFE. My Best Buy members get free shipping on all orders (it's free to join). Buy",
       "published": "2026-12-23T13:49:33+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -382,7 +662,7 @@
       "description": "At Amazon, get these CAT Men's Outline Steel Toe Work Boots for $50. It's the best price we could find by $60. Shipping is free. Buy Now at Amazon",
       "published": "2026-12-23T13:23:04+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -410,7 +690,7 @@
       "description": "This Insignia 55\" QLED 4K TV is $230 off at Best Buy. That matches the lowest price we've seen, beating the Amazon price today by $30. It has Dolby Vision HDR, Dolby Atmos audio support, and Fire TV with an Alexa voice remote. The price also matches its all-time low, per Keepa. My Best Buy members get free shipping on all orders (it's free to join)",
       "published": "2026-12-23T13:02:00+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -438,7 +718,7 @@
       "description": "This Calvin Klein Men's Classic Midweight Stand Collar Jacket, available in several colors (True Navy pictured), is 75% off at Macy's. Star Rewards members get free shipping (it's free to join). Buy Now at Macy's",
       "published": "2026-12-23T12:20:22+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -578,7 +858,7 @@
       "description": "Walmart has the Apple AirPods 4 at $15 off. That price sits $6 below the 90-day average. The earbuds are rated for up to 30 hours of total listening time with the charging case and carry an IP54 dust, sweat, and water resistance rating. Shipping is free on this order, too. Buy Now at Walmart Features Up to 5 hours of listening time per charge Up to",
       "published": "2026-12-23T08:33:25+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -12778,7 +13058,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -16166,7 +16446,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-24T01:33:05.546147+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -20240,35 +20520,33 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 9,
-      "checked": "2026-12-23T19:06:10.100188+00:00",
-      "total": 49,
+      "count": 4,
+      "checked": "2026-12-24T01:33:05.546147+00:00",
+      "total": 50,
       "skipped": {
-        "unrecognized_product": 29,
-        "article_or_roundup": 10,
-        "multiple_prices": 1
+        "unrecognized_product": 33,
+        "article_or_roundup": 11,
+        "multiple_prices": 2
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 7,
-      "checked": "2026-12-23T19:06:10.100188+00:00",
-      "total": 41,
+      "count": 9,
+      "checked": "2026-12-24T01:33:05.546147+00:00",
+      "total": 50,
       "skipped": {
-        "unrecognized_product": 23,
-        "article_or_roundup": 10,
+        "article_or_roundup": 13,
+        "unrecognized_product": 27,
         "multiple_prices": 1
       }
     },
     "Slickdeals": {
       "ok": true,
-      "count": 3,
-      "checked": "2026-12-23T19:06:10.100188+00:00",
+      "count": 5,
+      "checked": "2026-12-24T01:33:05.546147+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 20,
-        "multiple_prices": 1,
-        "article_or_roundup": 1
+        "unrecognized_product": 20
       }
     }
   },
