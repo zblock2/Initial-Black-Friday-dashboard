@@ -1,6 +1,398 @@
 {
-  "generatedAt": "2026-12-25T10:45:20.909824+00:00",
+  "generatedAt": "2026-12-25T18:48:50.114040+00:00",
   "deals": [
+    {
+      "id": "360b1f5d73702fbf5d96",
+      "title": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT + Free S&H",
+      "productTitle": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT + Free S&H",
+      "articleTitle": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H",
+      "url": "https://slickdeals.net/f/20586414-acer-nitro-65-gaming-desktop-pc-ryzen-7-8700f-rx-9060-xt-16gb-16gb-ddr5-1tb-ssd-1299-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1300.0,
+      "description": "Available at: * Best Buy [bestbuy.com] * Best Buy via eBay [ebay.com] *SPECS:* [list][*]AMD Ryzen 7 8700F 8-core, 16-thread (4.1GHz base / 5GHz boost) Processor[*]16GB DDR5 RAM (expandable to...",
+      "published": "2026-12-25T18:34:00+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 1300.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "97c81d7df8a97338dd4b",
+      "title": "48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) + Free S&H",
+      "productTitle": "48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) + Free S&H",
+      "articleTitle": "48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H",
+      "url": "https://slickdeals.net/f/20567823-amazfit-t-rex-3-48mm-rugged-smartwatch-w-dual-band-gps-amoled-display-onyx-black-194-93-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 195.0,
+      "description": "Amazon [amazon.com] has *Amazfit T-Rex 3 48mm Rugged Smartwatch w/ Dual-Band GPS & AMOLED Display (Onyx Black)* on sale for *$194.93*. *Shipping is free*.",
+      "published": "2026-12-25T18:01:22+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 195.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "11910c618e64b4c4b54b",
+      "title": "Sennheiser Momentum 4 Wireless Noise Cancelling Headphones for +",
+      "productTitle": "Sennheiser Momentum 4 Wireless Noise Cancelling Headphones for +",
+      "articleTitle": "Sennheiser Momentum 4 Wireless Noise Cancelling Headphones for $169 + free shipping",
+      "url": "https://www.dealnews.com/products/Sennheiser/Sennheiser-Momentum-4-Wireless-Noise-Cancelling-Headphones/564814.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 169.0,
+      "description": "Amazon has these Sennheiser Momentum 4 headphones for $169, down from $300. That matches the lowest price Amazon has charged for them in tracked price history. They are rated for up to 60 hours of playback and come with a carry case. Shipping is free. Buy Now at Amazon Features 60-hour battery life with fast charging Adaptive Noise Cancellation and",
+      "published": "2026-12-25T17:57:35+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 169.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "e6136d9f647375bf4890",
+      "title": "15.6\" 1080p IPS Portable Monitor for +",
+      "productTitle": "15.6\" 1080p IPS Portable Monitor for +",
+      "articleTitle": "15.6\" 1080p IPS Portable Monitor for $65 + free shipping",
+      "url": "https://www.dealnews.com/15-6-1080-p-IPS-Portable-Monitor-for-65-free-shipping/22537932.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 65.0,
+      "description": "This setup works well for anyone who wants a second screen for a laptop without being tied to a desk, since the detachable stand and five display modes let you switch between extended, mirrored, or standalone use depending on where you're working. At $65, it's half off the $130 list price. Apply coupon code \"41P74KIX\" for a savings of $65. Buy Now ",
+      "published": "2026-12-25T17:44:05+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 65.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "af4c6c67cb1366c54a2f",
+      "title": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
+      "productTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
+      "articleTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
+      "url": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 30.0,
+      "description": "Coostar Winter Boots for Men Insulated Waterproof Snow Boots Cold Weather [amazon.com] is *$29.99 w/ Prime after promo code *VP9LI3DZ* (50% off)* * $29.99 after promo code VP9LI3DZ (50% off) vs....",
+      "published": "2026-12-25T17:27:17+00:00",
+      "firstSeen": "2026-12-23T01:27:51.912731+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-23T01:27:51.912731+00:00",
+          "price": 30.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "dd6d88374dabcc8b491d",
+      "title": "Garvee Shoe Cabinet w/ 4 Flip Drawers + Free S&H",
+      "productTitle": "Garvee Shoe Cabinet w/ 4 Flip Drawers + Free S&H",
+      "articleTitle": "Garvee Shoe Cabinet w/ 4 Flip Drawers $30 + Free S&H",
+      "url": "https://slickdeals.net/f/20586876-garvee-flip-door-shoe-cabinet-w-adjustable-shelf-4-colors-4-drawer-30-00-6-drawer-35-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Furniture",
+      "price": 30.0,
+      "description": "Shipped and sold by Garvee Essentials via Amazon [amazon.com] has *Garvee 4-Drawer Flip Door Shoe Cabinet w/ Adjustable Shelf (4 Colors)* for $59.99 - 50% *= $30.00* when you apply code KUMU5SAF at...",
+      "published": "2026-12-25T17:20:14+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 30.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "35038089e45221ea0c11",
+      "title": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) + Free S&H",
+      "productTitle": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) + Free S&H",
+      "articleTitle": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) $20 + Free S&H",
+      "url": "https://slickdeals.net/f/20557044-cxk-bone-conduction-ipx7-waterproof-open-ear-headphones-with-mic-and-10h-playtime-19-99-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 20.0,
+      "description": "CXK *Bone Conduction IPX7 Waterproof Open Ear Headphones with Mic and 10H Playtime* $19.99 AC Balanced Audio, Lightweight Sports Headphones for Running, Cycling, Walking Sold by *Rayking...",
+      "published": "2026-12-25T16:58:52+00:00",
+      "firstSeen": "2026-12-20T12:34:01.765898+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-20T12:34:01.765898+00:00",
+          "price": 20.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ae6ade34f95a049f4bca",
+      "title": "Columbia Men's Glennaker Lake II Rain Jacket for from +",
+      "productTitle": "Columbia Men's Glennaker Lake II Rain Jacket for from +",
+      "articleTitle": "Columbia Men's Glennaker Lake II Rain Jacket for from $35 + free shipping",
+      "url": "https://www.dealnews.com/Columbia-Mens-Glennaker-Lake-II-Rain-Jacket-for-from-35-free-shipping/22537851.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 35.0,
+      "description": "At Amazon, this Columbia Men's Glennaker Lake II rain jacket is 50% off. The current price is $8 below its 90-day average on Amazon. Shipping is free. Buy Now at Amazon Features Waterproof rain jacket construction Attached hood Zipper front closure Lightweight fabric with no stretch Listed for mild weather Adult men's sizing from 1X through 6X, inc",
+      "published": "2026-12-25T16:31:27+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 35.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ce5803be2e5db4e13b21",
+      "title": "OtterBox Commuter Series iPhone 16 Pro Max Case for +",
+      "productTitle": "OtterBox Commuter Series iPhone 16 Pro Max Case for +",
+      "articleTitle": "OtterBox Commuter Series iPhone 16 Pro Max Case for $27 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Otter-Box-Commuter-Series-iPhone-16-Pro-Max-Case-for-27-free-shipping-w-Prime/22537839.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 27.0,
+      "description": "At Amazon, this OtterBox Commuter Series iPhone 16 Pro Max case is down from $50. The current price is $10 below its 90-day average on Amazon. The dual-layer case is compatible with MagSafe charging and accessories. Shipping is free for Prime members. Buy Now at Amazon Features Fits the iPhone 16 Pro Max Dual-layer design with a soft inner shell an",
+      "published": "2026-12-25T16:27:37+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 27.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f955da3149a95b842731",
+      "title": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB + Free S&H",
+      "productTitle": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB + Free S&H",
+      "articleTitle": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB $1050 + Free S&H",
+      "url": "https://slickdeals.net/f/20586381-hp-omnibook-x-flip-2-in-1-2026-16-fhd-oled-touch-ryzen-ai-9-465-32gb-lpddr5-512gb-ssd-1049-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 1050.0,
+      "description": "Best Buy has *HP OmniBook X Flip 2-in-1 Laptop* (16-c0033dx/D31MPUA#ABA) for *$1049.99*. *Shipping is free*. Thanks to Community Member *Dr.W* for finding this deal Best Buy also has (Open Box)...",
+      "published": "2026-12-25T16:26:10+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 1050.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "2-IN-1",
+      "group": "2-IN-1",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "81cd1c9b14b44967f479",
+      "title": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB + Free S&H",
+      "productTitle": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB + Free S&H",
+      "articleTitle": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H",
+      "url": "https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 650.0,
+      "description": "Best Buy has *Lenovo Yoga 7i 2-in-1 Laptop* (Luna Grey, 83JT0000US) on sale for *$**649.99*. *Shipping is free*. Thanks to Community Member *Frugie* for sharing this deal. ...",
+      "published": "2026-12-25T16:22:34+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 650.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "2-IN-1",
+      "group": "2-IN-1",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "8d340a7d0006a3206039",
+      "title": "Breville Barista Express Espresso Machine (Stainless Steel) + Free S&H",
+      "productTitle": "Breville Barista Express Espresso Machine (Stainless Steel) + Free S&H",
+      "articleTitle": "Breville Barista Express Espresso Machine (Stainless Steel) $470 + Free S&H",
+      "url": "https://slickdeals.net/f/20571948-breville-barista-express-espresso-machine-w-built-in-burr-grinder-brushed-stainless-steel-469-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Appliances",
+      "price": 470.0,
+      "description": "Amazon [amazon.com] has *Breville Barista Express BES870XL Espresso Machine w/ Built-In Burr Grinder (Brushed Stainless Steel)* on sale for *$469.99*. *Shipping is free*. *Compiled From Merchant's...",
+      "published": "2026-12-25T16:18:19+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 470.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "094c88e87004769dfddb",
+      "title": "242-Pc CRAFTSMAN VERSASTACK SAE & Metric Mechanics Tool Set w/ Case + Free S&H",
+      "productTitle": "242-Pc CRAFTSMAN VERSASTACK SAE & Metric Mechanics Tool Set w/ Case + Free S&H",
+      "articleTitle": "242-Pc CRAFTSMAN VERSASTACK SAE & Metric Mechanics Tool Set w/ Case $99 + Free S&H",
+      "url": "https://slickdeals.net/f/20586597-craftsman-versastack-242-piece-metric-and-standard-sae-mechanics-tool-set-with-hard-case-cmmt45242-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Home & Garden",
+      "price": 99.0,
+      "description": "Available for pickup and free fast delivery. Deal ends January 6. Overview Whether you’re changing the oil, replacing brake calipers, or tackling a full frame-off restoration, automotive...",
+      "published": "2026-12-25T15:49:01+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 99.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "242-PC",
+      "group": "242-PC",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ecef616827cba8b16a04",
+      "title": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X)",
+      "productTitle": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X)",
+      "articleTitle": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
+      "url": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 30.0,
+      "description": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
+      "published": "2026-12-25T15:27:18+00:00",
+      "firstSeen": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "history": [
+        {
+          "date": "2026-12-25T18:48:50.114040+00:00",
+          "price": 30.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "0094a2dc64f0a633caa5",
       "title": "CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU + Free Ship to Store",
@@ -489,7 +881,7 @@
       "description": "This COOLHUT ergonomic mesh office chair is $51 off at Walmart, bringing it to $59. It has a breathable mesh back, a double lumbar support system, and foldable armrests, and it supports up to 300 lbs. Shipping is free on this order, too. Buy Now at Walmart Features Breathable mesh back with a double lumbar support system 90-degree foldable armrests",
       "published": "2026-12-24T19:11:39+00:00",
       "firstSeen": "2026-12-25T01:26:03.239044+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-25T01:26:03.239044+00:00",
@@ -545,7 +937,7 @@
       "description": "At Woot, this Amazon Essentials women's fleece jacket is 68% off for a final price of $7.99. It comes in 17 colors, with sizes running from XS to 2X, and the purchase limit is 10 per customer. Prime members get free shipping. Buy Now at Woot! An Amazon Company Features Made from 100% recycled polyester with two-sided brushed fleece Regular fit, str",
       "published": "2026-12-24T18:46:18+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -1105,7 +1497,7 @@
       "description": "At Woot, get this Amazon Essentials Men's Mock Neck Puffer Jacket for $12. That's the best price we could find by $28 and a great deal for a men's puffer jacket. Prime members get free shipping. Deal ends January 3. Buy Now at Woot! An Amazon Company",
       "published": "2026-12-24T12:02:13+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -1581,7 +1973,7 @@
       "description": "With promo code \"NICEFIND10\", this open-box Samsung Viewfinity S5 monitor drops to $134.99. That's $112 under the cost of a factory-sealed unit. Shipping is free. Deal ends December 31. Buy Now at eBay Features 34\" 3440 x 1440 curved ultrawide display HDMI & DisplayPort",
       "published": "2026-12-23T20:56:58+00:00",
       "firstSeen": "2026-12-24T01:33:05.546147+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-24T01:33:05.546147+00:00",
@@ -1637,7 +2029,7 @@
       "description": "With promo code \"VIPDEC2026SAVE8\", this WorkPro wall garage cabinet drops to $51.52 at eBay. That's a $147 low. Shipping is free. Deal ends January 3rd. Buy Now at eBay Features One adjustable shelf with an 80-lb. weight capacity",
       "published": "2026-12-23T20:28:44+00:00",
       "firstSeen": "2026-12-24T01:33:05.546147+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-24T01:33:05.546147+00:00",
@@ -1978,7 +2370,7 @@
       "description": "This Novilla AiryFlow king size mattress is $137 off at Amazon. The price matches its all-time low on Amazon. The 14\" mattress uses medium-firm memory foam with cooling gel and a graphene-infused cover, and it weighs 87 lb. A 100-night trial and 10-year protection are included. Shipping is free. Deal expires December 31 at 3 am ET. Buy Now at Amazo",
       "published": "2026-12-23T14:22:31+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-24T10:37:18.321268+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -2524,34 +2916,6 @@
       "matchConfidence": "medium",
       "model": "2408X1506",
       "group": "2408X1506",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "af4c6c67cb1366c54a2f",
-      "title": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
-      "productTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
-      "articleTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
-      "url": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Clothing",
-      "price": 30.0,
-      "description": "Coostar Winter Boots for Men Insulated Waterproof Snow Boots Cold Weather [amazon.com] is *$29.99 w/ Prime after promo code *VP9LI3DZ* (50% off)* * $29.99 after promo code VP9LI3DZ (50% off) vs....",
-      "published": "2026-12-22T21:12:58+00:00",
-      "firstSeen": "2026-12-23T01:27:51.912731+00:00",
-      "updated": "2026-12-23T01:27:51.912731+00:00",
-      "history": [
-        {
-          "date": "2026-12-23T01:27:51.912731+00:00",
-          "price": 30.0,
-          "retailer": "Slickdeals"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
       "linkType": "deal_article"
     },
     {
@@ -4256,34 +4620,6 @@
         {
           "date": "2026-12-20T12:34:01.765898+00:00",
           "price": 160.0,
-          "retailer": "Slickdeals"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "35038089e45221ea0c11",
-      "title": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) + Free S&H",
-      "productTitle": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) + Free S&H",
-      "articleTitle": "CXK Bone Conduction Bluetooth Headphones w/ Mic (Black) $20 + Free S&H",
-      "url": "https://slickdeals.net/f/20557044-cxk-bone-conduction-ipx7-waterproof-open-ear-headphones-with-mic-and-10h-playtime-19-99-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Electronics",
-      "price": 20.0,
-      "description": "CXK *Bone Conduction IPX7 Waterproof Open Ear Headphones with Mic and 10H Playtime* $19.99 AC Balanced Audio, Lightweight Sports Headphones for Running, Cycling, Walking Sold by *Rayking...",
-      "published": "2026-12-20T07:39:05+00:00",
-      "firstSeen": "2026-12-20T12:34:01.765898+00:00",
-      "updated": "2026-12-20T12:34:01.765898+00:00",
-      "history": [
-        {
-          "date": "2026-12-20T12:34:01.765898+00:00",
-          "price": 20.0,
           "retailer": "Slickdeals"
         }
       ],
@@ -14430,7 +14766,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -17818,7 +18154,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-25T10:45:20.909824+00:00",
+      "updated": "2026-12-25T18:48:50.114040+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -21892,18 +22228,18 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 4,
-      "checked": "2026-12-25T10:45:20.909824+00:00",
+      "count": 5,
+      "checked": "2026-12-25T18:48:50.114040+00:00",
       "total": 50,
       "skipped": {
-        "unrecognized_product": 35,
-        "article_or_roundup": 11
+        "article_or_roundup": 9,
+        "unrecognized_product": 36
       }
     },
     "DealNews Editors": {
       "ok": true,
       "count": 7,
-      "checked": "2026-12-25T10:45:20.909824+00:00",
+      "checked": "2026-12-25T18:48:50.114040+00:00",
       "total": 41,
       "skipped": {
         "unrecognized_product": 22,
@@ -21913,11 +22249,12 @@
     },
     "Slickdeals": {
       "ok": true,
-      "count": 6,
-      "checked": "2026-12-25T10:45:20.909824+00:00",
+      "count": 10,
+      "checked": "2026-12-25T18:48:50.114040+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 19
+        "unrecognized_product": 14,
+        "article_or_roundup": 1
       }
     }
   },
