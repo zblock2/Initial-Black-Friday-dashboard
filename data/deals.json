@@ -1,6 +1,118 @@
 {
-  "generatedAt": "2026-12-26T01:17:33.736075+00:00",
+  "generatedAt": "2026-12-26T10:15:05.359351+00:00",
   "deals": [
+    {
+      "id": "47f94a7621568195d3a5",
+      "title": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors)",
+      "productTitle": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors)",
+      "articleTitle": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors) $10",
+      "url": "https://slickdeals.net/f/20586288-chaps-men-s-summit-fair-isle-quarter-zip-fleece-jacket-limited-sizes-various-colors-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 10.0,
+      "description": "Walmart [walmart.com] has *Chaps Men's Summit Fair Isle Quarter-Zip Fleece Jacket (Limited Sizes, Various Colors)* on sale for *$10*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com])...",
+      "published": "2026-12-26T09:28:55+00:00",
+      "firstSeen": "2026-12-26T10:15:05.359351+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T10:15:05.359351+00:00",
+          "price": 10.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "adfa5a44db3f0375ea18",
+      "title": "Streets of Rage 4 (Nintendo Switch Digital Download)",
+      "productTitle": "Streets of Rage 4 (Nintendo Switch Digital Download)",
+      "articleTitle": "Streets of Rage 4 (Nintendo Switch Digital Download) $5",
+      "url": "https://slickdeals.net/f/20579205-streets-of-rage-4-nintendo-switch-digital-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 5.0,
+      "description": "Nintendo eShop has *Streets of Rage 4 (Nintendo Switch Digital) for $4.99* https://www.nintendo.com/us/store...-4-switch/",
+      "published": "2026-12-26T08:07:26+00:00",
+      "firstSeen": "2026-12-26T10:15:05.359351+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T10:15:05.359351+00:00",
+          "price": 5.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "9448562560a6fa264b37",
+      "title": "25-Ct True Fresh Coffee Maker Cleaner & Descaler Tablets w/ S&S",
+      "productTitle": "25-Ct True Fresh Coffee Maker Cleaner & Descaler Tablets w/ S&S",
+      "articleTitle": "25-Ct True Fresh Coffee Maker Cleaner & Descaler Tablets $10 w/ S&S",
+      "url": "https://slickdeals.net/f/20574588-25-count-true-fresh-coffee-maker-cleaner-descaler-tablets-9-98-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Appliances",
+      "price": 10.0,
+      "description": "smarter vision via Amazon [amazon.com] has *25-Count True Fresh Coffee Maker Cleaner & Descaler Tablets* on sale for $19.97 - 45% off when you apply promo code 7GGKIASQ at checkout - 5% off when you...",
+      "published": "2026-12-26T07:52:03+00:00",
+      "firstSeen": "2026-12-26T10:15:05.359351+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T10:15:05.359351+00:00",
+          "price": 10.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "7b331da0a848773a09d8",
+      "title": "HOKA Men's Arahi 8 Road Running Shoes (2 Colors) + Free S&H",
+      "productTitle": "HOKA Men's Arahi 8 Road Running Shoes (2 Colors) + Free S&H",
+      "articleTitle": "HOKA Men's Arahi 8 Road Running Shoes (2 Colors) $97.50 + Free S&H",
+      "url": "https://slickdeals.net/f/20589516-hoka-men-s-arahi-8-shoe-2-colors-97-50-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 97.5,
+      "description": "Zappos.com [zappos.com] has *Hoka Men's Arahi 8 Shoe *on sale for *$97.50. Shipping is free* Available Colors: * Black/Skyward Blue [zappos.com] * Stucco/Grout [zappos.com]",
+      "published": "2026-12-26T07:45:06+00:00",
+      "firstSeen": "2026-12-26T10:15:05.359351+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T10:15:05.359351+00:00",
+          "price": 97.5,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "5a9073160ac73551bba7",
       "title": "89\" Serta Palisades Left Sectional Sofa w/ Storage Chaise (Oatmeal) + Free S&H",
@@ -125,7 +237,7 @@
       "description": "This Uyiton iPhone 18 Pro Max camera lens protector is $14, down from $23. It pairs sapphire glass with an aluminum alloy frame, a 9H hardness rating, and a 2-year manufacturer warranty. That price matches the all-time low tracked by Keepa for new listings on Amazon. Shipping is free for Prime members. Buy Now at Amazon Features Made for the iPhone",
       "published": "2026-12-25T22:41:22+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -153,7 +265,7 @@
       "description": "This Under Armour Men's Tech 2.0 T-shirt is up to 55% off at Amazon. That puts the price as low as about $13 and some of the lowest prices ever at Amazon. Shipping is free for Prime members. Buy Now at Amazon Features Made of 100% polyester Lightweight fabric Short-sleeve men's T-shirt with a pull-on design T-back style with a T-shirt collar",
       "published": "2026-12-25T22:33:25+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -181,7 +293,7 @@
       "description": "This 007 First Light Specialist Edition for PS5 is $20 off at Amazon. The $50 price matches its all-time low on Amazon. The Specialist Edition is sold only at Amazon. Shipping is free. Buy Now at Amazon Features Specialist Edition sold only at Amazon Made for PlayStation 5 Rated Teen Released May 27, 2026 Single-player James Bond origin story with ",
       "published": "2026-12-25T22:29:05+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -209,7 +321,7 @@
       "description": "Amazon has this Just Dance 2027: Decades of Hits Limited Edition for Nintendo Switch at 50% off. At $20, it sits $14 below its 90-day average price. The game is a download code with no game card, and it supports up to 6 local players. Shipping is free for Prime members. Buy Now at Amazon Features Dance to iconic hits from the 1970s to 2020s Accessi",
       "published": "2026-12-25T22:22:34+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -237,7 +349,7 @@
       "description": "These Lezzglt men's deck boots are 26% off at Amazon. The current price of $30 is the lowest price recorded according to Keepa. The waterproof rubber boots have a pull-on Chelsea design and a natural rubber lining. Shipping is free for Prime members. Buy Now at Amazon Features Waterproof rubber construction Pull-on Chelsea boot style with no heel N",
       "published": "2026-12-25T22:12:22+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -265,7 +377,7 @@
       "description": "At Amazon, these Lee Men's Specter Court sneakers are as low as $18, down from a regular price of $28. That price matches the all-time low tracked by Keepa. Shipping is free for Prime members. Buy Now at Amazon Features Men's court-style sneakers Lace-up closure Moderate cushioning Fits true to size Listed in UK sizing Chocolate/British Tan color",
       "published": "2026-12-25T22:09:05+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -293,7 +405,7 @@
       "description": "This Chefman compact microwave is $40 off the regular price at Amazon. At $70, it reaches its all-time low on Amazon, according to Keepa price history. Shipping is free. Buy Now at Amazon Features 0.7 cu. ft. capacity with a stainless steel interior 700W with 10 power levels 3 one-touch presets for popcorn, beverages, and leftovers +30 second butto",
       "published": "2026-12-25T22:03:42+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -321,7 +433,7 @@
       "description": "At Amazon, this Calvin Klein Classic Jersey Acid Wash hoodie drops to as low as $29, down from the $54 regular price. (Some selections have a clippable coupon on the Amazon product page, so look for that just a bit under the main price listing as you choose your color and size.) That price is $18 below its 90-day average. Shipping is free for Prime",
       "published": "2026-12-25T21:54:57+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -349,7 +461,7 @@
       "description": "These Calvin Klein Dilmen ankle boots are up to 61% off the regular price at Amazon. The lowest price of $78 is the lowest Amazon price on record for these. Shipping is free. Buy Now at Amazon Features Ankle-height boot shaft Lace-up closure Flat heel Item weight of 1.5 lb. Model number cmDILMEN",
       "published": "2026-12-25T21:50:27+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -377,7 +489,7 @@
       "description": "These SHOKZ OpenRun Pro 2 headphones are $75 off at Amazon in four colors and two sizes. The open-ear bone conduction design leaves ears uncovered, and the battery runs 12 hours with an IP55 dust and water resistance rating. The pictured Rose Gold Gift Edition is an Amazon exclusive and arrives in a gift box. Buy Now at Amazon Features Dual-driver ",
       "published": "2026-12-25T19:41:44+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -405,7 +517,7 @@
       "description": "These SHOKZ OpenRun Pro 2 headphones are $75 off at Amazon in four colors and two sizes. The open-ear bone conduction design leaves ears uncovered, and the battery runs 12 hours with an IP55 dust and water resistance rating. The pictured Rose Gold Gift Edition is an Amazon exclusive and arrives in a gift box. Buy Now at Amazon Features Dual-driver ",
       "published": "2026-12-25T19:41:44+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -433,7 +545,7 @@
       "description": "This GEARWRENCH 16-piece 3/8\" drive mechanics tool set is $17 at Home Depot. That's $2 less than the recent low on Amazon. The set uses a 72-tooth, 6-point design and comes in a solvent-resistant foam storage tray. Buy Now at Home Depot Features 16-piece mechanics tool set 3/8\" drive size SAE (standard) sizing 72-tooth, 6-point design Quick-release",
       "published": "2026-12-25T19:27:42+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -475,6 +587,34 @@
       "matchConfidence": "medium",
       "model": "4-DRAWER",
       "group": "4-DRAWER",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "e90735b4dd564e4f4b0d",
+      "title": "Amazfit T-Rex 3 GPS Smartwatch for +",
+      "productTitle": "Amazfit T-Rex 3 GPS Smartwatch for +",
+      "articleTitle": "Amazfit T-Rex 3 GPS Smartwatch for $195 + free shipping",
+      "url": "https://www.dealnews.com/Amazfit-T-Rex-3-GPS-Smartwatch-for-195-free-shipping/22538020.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 195.0,
+      "description": "This Amazfit T-Rex 3 smartwatch is $195, down from $280. That's the lowest price at Amazon in the past year. It has a 1.5\" AMOLED screen, dual-band GPS with offline maps, and up to 27 days of battery life, with no subscription required. Shipping is free. Buy Now at Amazon Features 1.5\" AMOLED display with up to 2,000 nits brightness Up to 27 days o",
+      "published": "2026-12-25T18:55:07+00:00",
+      "firstSeen": "2026-12-26T10:15:05.359351+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
+      "history": [
+        {
+          "date": "2026-12-26T10:15:05.359351+00:00",
+          "price": 195.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
       "linkType": "deal_article"
     },
     {
@@ -1357,7 +1497,7 @@
       "description": "This COOLHUT ergonomic mesh office chair is $51 off at Walmart, bringing it to $59. It has a breathable mesh back, a double lumbar support system, and foldable armrests, and it supports up to 300 lbs. Shipping is free on this order, too. Buy Now at Walmart Features Breathable mesh back with a double lumbar support system 90-degree foldable armrests",
       "published": "2026-12-24T19:11:39+00:00",
       "firstSeen": "2026-12-25T01:26:03.239044+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-25T01:26:03.239044+00:00",
@@ -1413,7 +1553,7 @@
       "description": "At Woot, this Amazon Essentials women's fleece jacket is 68% off for a final price of $7.99. It comes in 17 colors, with sizes running from XS to 2X, and the purchase limit is 10 per customer. Prime members get free shipping. Buy Now at Woot! An Amazon Company Features Made from 100% recycled polyester with two-sided brushed fleece Regular fit, str",
       "published": "2026-12-24T18:46:18+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -1973,7 +2113,7 @@
       "description": "At Woot, get this Amazon Essentials Men's Mock Neck Puffer Jacket for $12. That's the best price we could find by $28 and a great deal for a men's puffer jacket. Prime members get free shipping. Deal ends January 3. Buy Now at Woot! An Amazon Company",
       "published": "2026-12-24T12:02:13+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -2449,7 +2589,7 @@
       "description": "With promo code \"NICEFIND10\", this open-box Samsung Viewfinity S5 monitor drops to $134.99. That's $112 under the cost of a factory-sealed unit. Shipping is free. Deal ends December 31. Buy Now at eBay Features 34\" 3440 x 1440 curved ultrawide display HDMI & DisplayPort",
       "published": "2026-12-23T20:56:58+00:00",
       "firstSeen": "2026-12-24T01:33:05.546147+00:00",
-      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-24T01:33:05.546147+00:00",
@@ -2818,7 +2958,7 @@
       "description": "This Novilla AiryFlow king size mattress is $137 off at Amazon. The price matches its all-time low on Amazon. The 14\" mattress uses medium-firm memory foam with cooling gel and a graphene-infused cover, and it weighs 87 lb. A 100-night trial and 10-year protection are included. Shipping is free. Deal expires December 31 at 3 am ET. Buy Now at Amazo",
       "published": "2026-12-23T14:22:31+00:00",
       "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-25T18:48:50.114040+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-23T19:06:10.100188+00:00",
@@ -15214,7 +15354,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -18602,7 +18742,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-26T01:17:33.736075+00:00",
+      "updated": "2026-12-26T10:15:05.359351+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -22676,34 +22816,33 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 12,
-      "checked": "2026-12-26T01:17:33.736075+00:00",
+      "count": 13,
+      "checked": "2026-12-26T10:15:05.359351+00:00",
       "total": 50,
       "skipped": {
-        "unrecognized_product": 32,
-        "article_or_roundup": 5,
+        "unrecognized_product": 29,
+        "article_or_roundup": 7,
         "multiple_prices": 1
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 6,
-      "checked": "2026-12-26T01:17:33.736075+00:00",
+      "count": 7,
+      "checked": "2026-12-26T10:15:05.359351+00:00",
       "total": 41,
       "skipped": {
         "multiple_prices": 3,
-        "unrecognized_product": 24,
-        "article_or_roundup": 8
+        "unrecognized_product": 22,
+        "article_or_roundup": 9
       }
     },
     "Slickdeals": {
       "ok": true,
       "count": 4,
-      "checked": "2026-12-26T01:17:33.736075+00:00",
+      "checked": "2026-12-26T10:15:05.359351+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 20,
-        "article_or_roundup": 1
+        "unrecognized_product": 21
       }
     }
   },
