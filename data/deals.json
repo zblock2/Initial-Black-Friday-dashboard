@@ -1,6 +1,118 @@
 {
-  "generatedAt": "2026-12-26T22:00:16.433104+00:00",
+  "generatedAt": "2026-12-27T05:57:32.238104+00:00",
   "deals": [
+    {
+      "id": "2e8ed08455da4b43073e",
+      "title": "Madden NYC Men’s Crown Combat Boots (Black or Brown, Sizes 7.5-13)",
+      "productTitle": "Madden NYC Men’s Crown Combat Boots (Black or Brown, Sizes 7.5-13)",
+      "articleTitle": "Madden NYC Men’s Crown Combat Boots (Black or Brown, Sizes 7.5-13) $18",
+      "url": "https://slickdeals.net/f/20565045-madden-nyc-men-s-crown-combat-boots-black-or-brown-sizes-7-5-13-17-99-free-shipping-on-35-or-w-walmart-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 18.0,
+      "description": "Walmart has *Madden NYC Men's Crown Combat Boots* (various) on sale for *$17.99*. *Shipping is free* with Walmart+ (30-day trial for $1) or orders $35 or more, or select store pickup where available.",
+      "published": "2026-12-27T04:27:25+00:00",
+      "firstSeen": "2026-12-27T05:57:32.238104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T05:57:32.238104+00:00",
+          "price": 18.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "1f3cf976aeba62b42d54",
+      "title": "Refurb: Anker 8-in-1 USB C Dual HDMI Laptop Docking Station + Free S&H",
+      "productTitle": "Refurb: Anker 8-in-1 USB C Dual HDMI Laptop Docking Station + Free S&H",
+      "articleTitle": "Refurb: Anker 8-in-1 USB C Dual HDMI Laptop Docking Station $16.20 + Free S&H",
+      "url": "https://slickdeals.net/f/20592801-bestbuy-refurbished-by-ankerdirect-anker-laptop-docking-station-dual-monitor-8-in-1-usb-c-hub-with-4k-hdmi-gray-16-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 16.2,
+      "description": "Condition: excellent Sold & shipped by AnkerDirect Description Anker Laptop Docking Station Dual Monitor, 8-in-1 USB C Hub with 4K HDMI | Dual HDMI USB C Dock, 1Gbps Ethernet, 85W Max PD, SD/TF...",
+      "published": "2026-12-27T03:32:23+00:00",
+      "firstSeen": "2026-12-27T05:57:32.238104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T05:57:32.238104+00:00",
+          "price": 16.2,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "8-IN-1",
+      "group": "8-IN-1",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "6840b78768b0eb49f69f",
+      "title": "3-Port TALIX Zeta 23,450mAh 240W Laptop Power Bank w/ TFT Display & USB-C Cable + Free S&H",
+      "productTitle": "3-Port TALIX Zeta 23,450mAh 240W Laptop Power Bank w/ TFT Display & USB-C Cable + Free S&H",
+      "articleTitle": "3-Port TALIX Zeta 23,450mAh 240W Laptop Power Bank w/ TFT Display & USB-C Cable $80 + Free S&H",
+      "url": "https://slickdeals.net/f/20588760-talix-zeta-240w-23450mah-3-port-portable-laptop-power-bank-80-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 80.0,
+      "description": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *TALIX Zeta 240W 23,450mAh 3-Port Portable Laptop Power Bank* on sale for $199.99 - 60% off when you apply promo code 1MJ3FJ1K at checkout...",
+      "published": "2026-12-27T02:12:08+00:00",
+      "firstSeen": "2026-12-27T05:57:32.238104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T05:57:32.238104+00:00",
+          "price": 80.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "3-PORT",
+      "group": "3-PORT",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c3d693557a8c6d491790",
+      "title": "Lenovo Yoga 7a 2-in-1 Laptop: 16\" 2K Touch, Ryzen AI 7 445, 16GB RAM, 1TB SSD + Free S&H",
+      "productTitle": "Lenovo Yoga 7a 2-in-1 Laptop: 16\" 2K Touch, Ryzen AI 7 445, 16GB RAM, 1TB SSD + Free S&H",
+      "articleTitle": "Lenovo Yoga 7a 2-in-1 Laptop: 16\" 2K Touch, Ryzen AI 7 445, 16GB RAM, 1TB SSD $850 + Free S&H",
+      "url": "https://slickdeals.net/f/20590947-849-99-lenovo-yoga-7a-2-in-1-16-2k-lcd-touchscreen-laptop-amd-ryzen-ai-7-445-16gb-ram-1tb-ssd-backlit-keyboard-copilot-pc-seashell?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 850.0,
+      "description": "Best Buy has *Lenovo Yoga 7a 2-in-1 16\" 2K LCD Touchscreen Laptop* (Seashell, 83TF0005US) on sale for *$849.99*. *Shipping is free*. Best Buy via eBay also has *Lenovo Yoga 7a 2-in-1 16\" 2K LCD...",
+      "published": "2026-12-27T01:44:42+00:00",
+      "firstSeen": "2026-12-27T05:57:32.238104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T05:57:32.238104+00:00",
+          "price": 850.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "2-IN-1",
+      "group": "2-IN-1",
+      "linkType": "deal_article"
+    },
     {
       "id": "a9377bb56b7aed7bf5ab",
       "title": "Hallmark Keepsake Sony PlayStation Console Christmas Ornament",
@@ -69,7 +181,7 @@
       "description": "Amazon has these LK tempered glass screen protectors for Apple Watch Ultra models at $5 for a 6-pack, down from $7. That matches the lowest price Keepa has tracked on Amazon. The pack covers the Ultra, Ultra 2, Ultra 3, and Ultra 4 and includes an alignment frame for installation. Shipping is free for Prime members. Buy Now at Amazon Features Pack ",
       "published": "2026-12-26T21:07:38+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -97,7 +209,7 @@
       "description": "These Bose QuietComfort headphones are $167. That's $72 below the 90-day average at Amazon. They have active noise cancelling, up to 24 hours of battery life, and a wired option with the included audio cable. Shipping is free. Buy Now at Amazon Features Active noise cancelling with Quiet and Aware listening modes Up to 24 hours of battery life per ",
       "published": "2026-12-26T20:48:39+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -125,7 +237,7 @@
       "description": "At Amazon, this Miracase iPhone 15 Pro case is 33% off. The $16 price matches the all-time low tracked by Keepa. The case is MagSafe compatible and comes with a tempered screen protector. Shipping is free for Prime members. Buy Now at Amazon Features Made for the 6.1\" iPhone 15 Pro MagSafe compatible w/ built-in magnets for chargers & magnetic acce",
       "published": "2026-12-26T20:41:41+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -153,7 +265,7 @@
       "description": "At Amazon, this Samsung Odyssey G5 monitor is $160, down from the $280 regular price. That matches its all-time low on Amazon. The 27\" QHD IPS panel runs at 180Hz with a 1ms response time and supports both FreeSync and G-Sync Compatible. Shipping is free. Buy Now at Amazon Features 27\" QHD (2560 x 1440) IPS display 180Hz refresh rate with 1ms respo",
       "published": "2026-12-26T20:19:51+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -181,7 +293,7 @@
       "description": "At Amazon, this SANSUI curved gaming monitor is $90 off the regular price. The $160 price matches the lowest new price tracked by Keepa. The screen runs at 2560 x 1440 resolution with a 280Hz refresh rate, and it has two HDMI 2.1 ports plus one DisplayPort. Shipping is free. Buy Now at Amazon Features 27\" curved IPS screen with 2560 x 1440 resoluti",
       "published": "2026-12-26T20:09:26+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -209,7 +321,7 @@
       "description": "This Style & Co Fair Isle cardigan sweater is 40% off at Macy's, dropping to $54. It's available at this price in the color Deep Black and sizes XS-XL. Star Rewards members get free shipping (it's free to join). Buy Now at Macy's Features Fair Isle pattern with a full front zip closure Polo collar and long sleeves Ribbed knit cuffs and hem 61% poly",
       "published": "2026-12-26T19:58:55+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -265,7 +377,7 @@
       "description": "This Lenovo Yoga 7a 2-in-1 laptop is $700 off at Best Buy. That's a new all-time low among Amazon sellers, $269 below the previous lowest price. It has a 16\" 1920 x 1200 touchscreen that flips 360°, plus 16GB of memory and 1TB of storage. My Best Buy members get free shipping on all orders (it's free to join). Buy Now at Best Buy Features LCD displ",
       "published": "2026-12-26T19:16:11+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -321,7 +433,7 @@
       "description": "This RIDGID 18V drywall cut-out tool kit with a 2.0Ah battery and charger is $69 at Home Depot, $10 less than when we last covered it in October. The tool runs at 28,000 RPM and has tool-free depth adjustment. Buy Now at Home Depot Features Includes an 18V drywall cut-out tool, 2.0 Ah battery, and charger",
       "published": "2026-12-26T18:31:02+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -349,7 +461,7 @@
       "description": "This Lenovo IdeaPad Slim 3i 15.6\" laptop is $300 at Best Buy. That's $75 below the all-time low for new units on Amazon. It has a Full HD screen, an Intel N355 processor, 8GB of memory, and 128GB of storage. My Best Buy members get free shipping on all orders (it's free to join). Buy Now at Best Buy Features AI-driven productivity features Slim por",
       "published": "2026-12-26T18:21:47+00:00",
       "firstSeen": "2026-12-26T22:00:16.433104+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T22:00:16.433104+00:00",
@@ -363,6 +475,34 @@
       "matchConfidence": "medium",
       "model": "6-INCH",
       "group": "6-INCH",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "4acf8cac699d025e11ee",
+      "title": "Under Armour Women's Rival Core Short Sleeve T-Shirt for + shipping varies",
+      "productTitle": "Under Armour Women's Rival Core Short Sleeve T-Shirt for + shipping varies",
+      "articleTitle": "Under Armour Women's Rival Core Short Sleeve T-Shirt for $17 + shipping varies",
+      "url": "https://www.dealnews.com/Under-Armour-Womens-Rival-Core-Short-Sleeve-T-Shirt-for-17-shipping-varies/22540297.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 17.0,
+      "description": "This Under Armour Rival Core women's short sleeve tee is $17, down from $33. That's $10 under the 90-day average at Amazon. The cotton-blend fabric has 4-way stretch, a ribbed collar, and odor control, and it's cut in a regular fit. Buy Now at Under Armour Features 57% cotton, 38% polyester, and 5% elastane blend 4-way stretch fabric Odor control t",
+      "published": "2026-12-26T18:08:29+00:00",
+      "firstSeen": "2026-12-27T05:57:32.238104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
+      "history": [
+        {
+          "date": "2026-12-27T05:57:32.238104+00:00",
+          "price": 17.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
       "linkType": "deal_article"
     },
     {
@@ -1161,7 +1301,7 @@
       "description": "These SHOKZ OpenRun Pro 2 headphones are $75 off at Amazon in four colors and two sizes. The open-ear bone conduction design leaves ears uncovered, and the battery runs 12 hours with an IP55 dust and water resistance rating. The pictured Rose Gold Gift Edition is an Amazon exclusive and arrives in a gift box. Buy Now at Amazon Features Dual-driver ",
       "published": "2026-12-25T19:41:44+00:00",
       "firstSeen": "2026-12-26T01:17:33.736075+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-26T01:17:33.736075+00:00",
@@ -2141,7 +2281,7 @@
       "description": "This COOLHUT ergonomic mesh office chair is $51 off at Walmart, bringing it to $59. It has a breathable mesh back, a double lumbar support system, and foldable armrests, and it supports up to 300 lbs. Shipping is free on this order, too. Buy Now at Walmart Features Breathable mesh back with a double lumbar support system 90-degree foldable armrests",
       "published": "2026-12-24T19:11:39+00:00",
       "firstSeen": "2026-12-25T01:26:03.239044+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-25T01:26:03.239044+00:00",
@@ -2197,7 +2337,7 @@
       "description": "At Woot, this Amazon Essentials women's fleece jacket is 68% off for a final price of $7.99. It comes in 17 colors, with sizes running from XS to 2X, and the purchase limit is 10 per customer. Prime members get free shipping. Buy Now at Woot! An Amazon Company Features Made from 100% recycled polyester with two-sided brushed fleece Regular fit, str",
       "published": "2026-12-24T18:46:18+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -2757,7 +2897,7 @@
       "description": "At Woot, get this Amazon Essentials Men's Mock Neck Puffer Jacket for $12. That's the best price we could find by $28 and a great deal for a men's puffer jacket. Prime members get free shipping. Deal ends January 3. Buy Now at Woot! An Amazon Company",
       "published": "2026-12-24T12:02:13+00:00",
       "firstSeen": "2026-12-24T18:54:13.299370+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-24T18:54:13.299370+00:00",
@@ -3205,7 +3345,7 @@
       "description": "With promo code \"NICEFIND10\", this open-box Samsung Viewfinity S5 monitor drops to $134.99. That's $112 under the cost of a factory-sealed unit. Shipping is free. Deal ends December 31. Buy Now at eBay Features 34\" 3440 x 1440 curved ultrawide display HDMI & DisplayPort",
       "published": "2026-12-23T20:56:58+00:00",
       "firstSeen": "2026-12-24T01:33:05.546147+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-24T01:33:05.546147+00:00",
@@ -3261,7 +3401,7 @@
       "description": "With promo code \"VIPDEC2026SAVE8\", this WorkPro wall garage cabinet drops to $51.52 at eBay. That's a $147 low. Shipping is free. Deal ends January 3rd. Buy Now at eBay Features One adjustable shelf with an 80-lb. weight capacity",
       "published": "2026-12-23T20:28:44+00:00",
       "firstSeen": "2026-12-24T01:33:05.546147+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-24T01:33:05.546147+00:00",
@@ -15942,7 +16082,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -19330,7 +19470,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-26T22:00:16.433104+00:00",
+      "updated": "2026-12-27T05:57:32.238104+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -23404,19 +23544,19 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 9,
-      "checked": "2026-12-26T22:00:16.433104+00:00",
-      "total": 49,
+      "count": 10,
+      "checked": "2026-12-27T05:57:32.238104+00:00",
+      "total": 50,
       "skipped": {
-        "unrecognized_product": 36,
-        "article_or_roundup": 3,
+        "unrecognized_product": 37,
+        "article_or_roundup": 2,
         "multiple_prices": 1
       }
     },
     "DealNews Editors": {
       "ok": true,
       "count": 8,
-      "checked": "2026-12-26T22:00:16.433104+00:00",
+      "checked": "2026-12-27T05:57:32.238104+00:00",
       "total": 41,
       "skipped": {
         "multiple_prices": 3,
@@ -23427,12 +23567,11 @@
     "Slickdeals": {
       "ok": true,
       "count": 4,
-      "checked": "2026-12-26T22:00:16.433104+00:00",
+      "checked": "2026-12-27T05:57:32.238104+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 18,
-        "multiple_prices": 1,
-        "article_or_roundup": 2
+        "unrecognized_product": 20,
+        "article_or_roundup": 1
       }
     }
   },
