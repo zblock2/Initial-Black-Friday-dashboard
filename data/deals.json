@@ -1,6 +1,510 @@
 {
-  "generatedAt": "2026-12-29T17:23:12.398038+00:00",
+  "generatedAt": "2026-12-29T23:45:09.900468+00:00",
   "deals": [
+    {
+      "id": "2109e4e6a652db25a6bd",
+      "title": "Greenworks 1,900-PSI 1.2-GPM Electric Pressure Washer for +",
+      "productTitle": "Greenworks 1,900-PSI 1.2-GPM Electric Pressure Washer for +",
+      "articleTitle": "Greenworks 1,900-PSI 1.2-GPM Electric Pressure Washer for $100 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/products/Greenworks/Greenworks-1-900-PSI-1-2-GPM-Electric-Pressure-Washer/577770.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 100.0,
+      "description": "Amazon offers the Greenworks 1,900-PSI 1.2-GPM Electric Pressure Washer for $99.99. That's a $26 low. Shipping is free. Buy Now at Amazon Features 1,900 PSI max pressure and 1.2 gallons per minute max flow 35-foot power cord with a built-in safety shutoff plug 25°, 40°, and turbo nozzles plus a soap applicator 20-foot hose and spray gun",
+      "published": "2026-12-29T23:28:10+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 100.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "900-PSI",
+      "group": "900-PSI",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "60871ddf907227a55308",
+      "title": "Anvil 27-Piece Kitchen Drawer Tool Kit w/ Case for +",
+      "productTitle": "Anvil 27-Piece Kitchen Drawer Tool Kit w/ Case for +",
+      "articleTitle": "Anvil 27-Piece Kitchen Drawer Tool Kit w/ Case for $12 + free shipping",
+      "url": "https://www.dealnews.com/products/Anvil/Anvil-27-Piece-Kitchen-Drawer-Tool-Kit-w-Case/577766.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 12.0,
+      "description": "Home Depot offers the Anvil 27-Piece Kitchen Drawer Tool Kit for $11.97. That's a $6 low. Shipping is free. Buy Now at Home Depot",
+      "published": "2026-12-29T23:14:09+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 12.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "27-PIECE",
+      "group": "27-PIECE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "d89bbf4025d3208e064e",
+      "title": "Borderlands 4 (Xbox Series X or PlayStation 5) + Free S&H",
+      "productTitle": "Borderlands 4 (Xbox Series X or PlayStation 5) + Free S&H",
+      "articleTitle": "Borderlands 4 (Xbox Series X or PlayStation 5) $15 + Free S&H",
+      "url": "https://slickdeals.net/f/20598564-14-97-borderlands-4-ps5-or-xbox-series-x-video-game-bjs-wholesale-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 15.0,
+      "description": "Playstation 5 https://www.bjs.com/product/borde...005802333/ Xbox Series X https://www.bjs.com/product/borde...005802321/",
+      "published": "2026-12-29T22:53:24+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 15.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "802dac5759a44ecbe94e",
+      "title": "HP Essential Intel N150 14\" Laptop PC for +",
+      "productTitle": "HP Essential Intel N150 14\" Laptop PC for +",
+      "articleTitle": "HP Essential Intel N150 14\" Laptop PC for $300 + free shipping",
+      "url": "https://www.dealnews.com/HP-Essential-Intel-N150-14-Laptop-PC-for-300-free-shipping/22549147.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 300.0,
+      "description": "At Amazon, this HP Essential 14\" laptop is $300, down from $800. The price includes a 1-year Microsoft 365 Personal subscription with 1TB of cloud storage. That price ties the all-time low tracked on Amazon. Shipping is free. Buy Now at Amazon Features 14\" anti-glare display with 1366 x 768 resolution Intel N150 4-core processor, up to 3.6GHz 4GB R",
+      "published": "2026-12-29T22:37:07+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 300.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "2264d509fac507c0013c",
+      "title": "Apple Mac Studio Desktop (2025): M4 Max 16-Core Chip, 1TB SSD, 64GB RAM, MacOS + Free S&H",
+      "productTitle": "Apple Mac Studio Desktop (2025): M4 Max 16-Core Chip, 1TB SSD, 64GB RAM, MacOS + Free S&H",
+      "articleTitle": "Apple Mac Studio Desktop (2025): M4 Max 16-Core Chip, 1TB SSD, 64GB RAM, MacOS $3199 + Free S&H",
+      "url": "https://slickdeals.net/f/20602338-apple-mac-studio-m4-max-64gb-ram-1tb-ssd-3199?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 3199.0,
+      "description": "Key Features: * Apple M4 Max 16-Core CPU * 64GB Unified RAM | 1TB SSD * 40-Core GPU | 16-Core Neural Engine * UHS-II SDXC Card Reader * Wi-Fi 6E (802.11ax) | Bluetooth 5.3 * 4 x Thunderbolt 5...",
+      "published": "2026-12-29T22:23:29+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 3199.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "16-CORE",
+      "group": "16-CORE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "135ccaf5aee4dced4fe3",
+      "title": "Geek Squad Refurb (Good): 46mm Samsung Galaxy Watch8 Classic Smartwatch (GPS) + Free S&H",
+      "productTitle": "Geek Squad Refurb (Good): 46mm Samsung Galaxy Watch8 Classic Smartwatch (GPS) + Free S&H",
+      "articleTitle": "Geek Squad Refurb (Good): 46mm Samsung Galaxy Watch8 Classic Smartwatch (GPS) $180 + Free S&H",
+      "url": "https://slickdeals.net/f/20603403-refurb-samsung-galaxy-watch8-classic-46mm-stainless-steel-smartwatch-black-179-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 180.0,
+      "description": "*Best Buy* [bestbuy.com] has *Refurbished Samsung Galaxy Watch8 Classic 46mm Stainless Steel Smartwatch (Black)* on sale for *$179.99*. *Shipping is free.*",
+      "published": "2026-12-29T21:56:15+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 180.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "WATCH8",
+      "group": "WATCH8",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "4fda20b06f32cfd99382",
+      "title": "Craftsman 2000 Series 5-Drawer Steel Rolling Tool Cabinet for +",
+      "productTitle": "Craftsman 2000 Series 5-Drawer Steel Rolling Tool Cabinet for +",
+      "articleTitle": "Craftsman 2000 Series 5-Drawer Steel Rolling Tool Cabinet for $229 + free shipping",
+      "url": "https://www.dealnews.com/products/Craftsman/Craftsman-2000-Series-5-Drawer-Steel-Rolling-Tool-Cabinet/489092.html?iref=rss",
+      "source": "DealNews",
+      "category": "Furniture",
+      "price": 229.0,
+      "description": "At Lowe's, this Craftsman 2000 Series 5-drawer rolling tool cabinet is $55 off. The steel cabinet has soft-close drawers and is rated for up to 100 lbs. of tools & attachments. MyLowe's Rewards members get free shipping on this order (it's free to join). Pickup may also be available. Offer ends January 13. Buy Now at Lowe's Features measures 26.85\"",
+      "published": "2026-12-29T21:54:13+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 229.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "5-DRAWER",
+      "group": "5-DRAWER",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "562419a9a2dc4cf2ec20",
+      "title": "JLab JBuds ANC 3 Active Noise Cancelling True Wireless Earbuds for +",
+      "productTitle": "JLab JBuds ANC 3 Active Noise Cancelling True Wireless Earbuds for +",
+      "articleTitle": "JLab JBuds ANC 3 Active Noise Cancelling True Wireless Earbuds for $42 + free shipping",
+      "url": "https://www.dealnews.com/JLab-JBuds-ANC-3-Active-Noise-Cancelling-True-Wireless-Earbuds-for-42-free-shipping/22549097.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 42.0,
+      "description": "At Amazon, these JLab JBuds ANC 3 earbuds are 35% off. The current price is $9 below the 90-day average. Total playtime is 42+ hours with the case, or 34+ hours with noise cancelling on, and the earbuds can stay connected to 2 devices at once. Shipping is free. Buy Now at Amazon Features 42+ hours of total playtime with the charging case, 9+ hours ",
+      "published": "2026-12-29T21:50:36+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 42.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "83f6b45ba2cdbd3816e7",
+      "title": "WorkPro 408-Piece Mechanics Tool Set for +",
+      "productTitle": "WorkPro 408-Piece Mechanics Tool Set for +",
+      "articleTitle": "WorkPro 408-Piece Mechanics Tool Set for $110 + free shipping",
+      "url": "https://www.dealnews.com/Work-Pro-408-Piece-Mechanics-Tool-Set-for-110-free-shipping/22549096.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 110.0,
+      "description": "Walmart offers the WorkPro 408-Piece Mechanics Tool Set for $109.99. That's a $70 low and its best price. Shipping is free. Buy Now at Walmart",
+      "published": "2026-12-29T21:49:00+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 110.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "408-PIECE",
+      "group": "408-PIECE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c148044ab4ae07ece3cd",
+      "title": "12-Mo Xbox Game Pass Essential Membership (Email Delivery)",
+      "productTitle": "12-Mo Xbox Game Pass Essential Membership (Email Delivery)",
+      "articleTitle": "12-Mo Xbox Game Pass Essential Membership (Email Delivery) $58.70",
+      "url": "https://slickdeals.net/f/20602974-12-mo-xbox-game-pass-essential-membership-email-delivery-58-70?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 58.7,
+      "description": "Newegg has XBOX Game Pass Essential – 12 Month Membership (Email Delivery) for $61.99 with promo code *ACSF349*. https://www.newegg.com/microsoft/...6888351003 *Bundle with the game below for...",
+      "published": "2026-12-29T21:44:07+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 58.7,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f8108ebf0c8fe4414b99",
+      "title": "Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD + Free S&H",
+      "productTitle": "Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD + Free S&H",
+      "articleTitle": "Acer Revo Box AI Mini Desktop PC: Ryzen AI 9 465, 16GB DDR5, 512GB SSD $680 + Free S&H",
+      "url": "https://slickdeals.net/f/20594115-acer-revo-box-ai-mini-pc-desktop-copilot-pc-amd-ryzen-ai-9-465-2026-16gb-ddr5-memory-512gb-storage-black-679-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 680.0,
+      "description": "https://www.bestbuy.com/product/a...hatgpt.com",
+      "published": "2026-12-29T21:28:03+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 680.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c9e9da67df1a319239f3",
+      "title": "JLab JBuds Lux ANC Wireless Over-Ear Headphones for +",
+      "productTitle": "JLab JBuds Lux ANC Wireless Over-Ear Headphones for +",
+      "articleTitle": "JLab JBuds Lux ANC Wireless Over-Ear Headphones for $50 + free shipping",
+      "url": "https://www.dealnews.com/JLab-JBuds-Lux-ANC-Wireless-Over-Ear-Headphones-for-50-free-shipping/22549072.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 50.0,
+      "description": "Amazon has these JLab JBuds Lux ANC headphones at 50% off. The current price is $15 below the 90-day average. Battery life runs 40+ hours with noise cancellation on, and the headphones can connect to two devices at once. Shipping is free. Buy Now at Amazon Features Up to 40+ hours of battery life with noise cancellation on Hybrid active noise cance",
+      "published": "2026-12-29T21:26:16+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 50.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "5b43e1e4f0703c92197a",
+      "title": "Refurb Apple Watch Ultra GPS + Cellular 49mm Smartwatch for +",
+      "productTitle": "Refurb Apple Watch Ultra GPS + Cellular 49mm Smartwatch for +",
+      "articleTitle": "Refurb Apple Watch Ultra GPS + Cellular 49mm Smartwatch for $280 + free shipping",
+      "url": "https://www.dealnews.com/products/Apple/Apple-Watch-Ultra-GPS-Cellular-49-mm-Smartwatch/358184.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 280.0,
+      "description": "At Best Buy, this Geek Squad refurbished Apple Watch Ultra costs $280, down from $799. The Good-condition unit has light scratches visible when the screen is off, at least 80% battery capacity, and a 90-day warranty. A 4-month Apple Fitness+ trial is also included. My Best Buy members get free shipping on all orders (it's free to join). Buy Now at ",
+      "published": "2026-12-29T21:25:57+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 280.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "af17364ccf8ccb60b651",
+      "title": "Apple Watch Ultra 3 49mm GPS + Cellular Smart Watch for +",
+      "productTitle": "Apple Watch Ultra 3 49mm GPS + Cellular Smart Watch for +",
+      "articleTitle": "Apple Watch Ultra 3 49mm GPS + Cellular Smart Watch for $549 + free shipping",
+      "url": "https://www.dealnews.com/products/Apple/Apple-Watch-Ultra-3-49-mm-GPS-Cellular-Smart-Watch/496563.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 549.0,
+      "description": "This Apple Watch Ultra 3 is $250 off at Best Buy. The $549 price matches its all-time low. It has a titanium case, up to 42 hours of battery life, and built-in cellular. Best Buy also includes 4 free months of Apple Fitness+. My Best Buy members get free shipping on all orders (it's free to join). Buy Now at Best Buy Features 49mm titanium case wit",
+      "published": "2026-12-29T21:13:34+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 549.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "51ff36c859b54c9cd555",
+      "title": "Apple MacBook Air M5 13.6\" Laptop for +",
+      "productTitle": "Apple MacBook Air M5 13.6\" Laptop for +",
+      "articleTitle": "Apple MacBook Air M5 13.6\" Laptop for $1,099 + free shipping",
+      "url": "https://www.dealnews.com/Apple-Mac-Book-Air-M5-13-6-Laptop-for-1-099-free-shipping/22549054.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 1099.0,
+      "description": "At Amazon, this Apple MacBook Air M5 13.6\" laptop is $200 off the regular price. It comes with 16GB of memory and 512GB of storage. Shipping is free. Buy Now at Amazon Features Apple M5 chip 13.6\" Liquid Retina display 16GB of memory & 512GB of storage Up to 18 hours of battery life, per Apple Two Thunderbolt 4 ports, a MagSafe charging port, and a",
+      "published": "2026-12-29T21:07:29+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 1099.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "19f9e54664626f339fe5",
+      "title": "Vibrant Life Holiday Pet Sweater for Dogs & Cats (various) + Free Pickup",
+      "productTitle": "Vibrant Life Holiday Pet Sweater for Dogs & Cats (various) + Free Pickup",
+      "articleTitle": "Vibrant Life Holiday Pet Sweater for Dogs & Cats (various) $2 + Free Pickup",
+      "url": "https://slickdeals.net/f/20603502-vibrant-life-holiday-apres-ski-pet-sweater-for-dogs-and-cats-1-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 2.0,
+      "description": "https://www.walmart.com/ip/Vibran...9973460576 Vibrant Life Holiday Boss Lady Sweater for Dogs and Cats, Pink and Red, Extra Small https://www.walmart.com/ip/Vibran...9950867103",
+      "published": "2026-12-29T21:06:47+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 2.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "de0b9bddae974ad310f5",
+      "title": "De'Longhi La Specialista Arte Espresso Machine + Free S&H w/ Prime",
+      "productTitle": "De'Longhi La Specialista Arte Espresso Machine + Free S&H w/ Prime",
+      "articleTitle": "De'Longhi La Specialista Arte Espresso Machine $300 + Free S&H w/ Prime",
+      "url": "https://slickdeals.net/f/20593911-299-99-new-de-longhi-la-specialista-espresso-machine-with-grinder-milk-frother-1450w-stainless-steel-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Appliances",
+      "price": 300.0,
+      "description": "Woot! has De'Longhi La Specialista Espresso Machine with Grinder, Milk Frother, 1450W, Barista Kit - Bean to Cup Coffee & Cappuccino Maker,Stainless Steel, Black for $299.99. Shipping is free for...",
+      "published": "2026-12-29T21:02:48+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 300.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "d0333f199a4f0becc02a",
+      "title": "edx Electric Standing Desk w/ Memory Presets for +",
+      "productTitle": "edx Electric Standing Desk w/ Memory Presets for +",
+      "articleTitle": "edx Electric Standing Desk w/ Memory Presets for $69 + free shipping",
+      "url": "https://www.dealnews.com/edx-Electric-Standing-Desk-w-Memory-Presets-for-69-free-shipping/22549014.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Furniture",
+      "price": 69.0,
+      "description": "This 40\" x 24\" edx electric standing desk is $69 at Walmart. That's $61 off the regular price. It moves between 28\" and 46\" high, has three memory buttons, and holds up to 154 lbs. Shipping is free on this order, too. Buy Now at Walmart Features 40\" x 24\" wooden desktop Height adjusts from 28.4\" to 46.5\" 3 memory buttons for saved heights Holds up ",
+      "published": "2026-12-29T20:30:59+00:00",
+      "firstSeen": "2026-12-29T23:45:09.900468+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
+      "history": [
+        {
+          "date": "2026-12-29T23:45:09.900468+00:00",
+          "price": 69.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "d8e9d2a4b426c1fbfa5a",
       "title": "Levi's Boys' 502 Regular Taper Fit Performance Jeans for +",
@@ -489,7 +993,7 @@
       "description": "At Walmart, this Patbrela extendable dining table is $125 off. It stretches from 43.3\" to 59\" to seat four to six people and has a two-tier storage cabinet built in. Shipping is free on this order, too. Buy Now at Walmart",
       "published": "2026-12-29T11:10:53+00:00",
       "firstSeen": "2026-12-29T17:23:12.398038+00:00",
-      "updated": "2026-12-29T17:23:12.398038+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
       "history": [
         {
           "date": "2026-12-29T17:23:12.398038+00:00",
@@ -1609,7 +2113,7 @@
       "description": "At Woot, get these Amazon Essentials Men's Slim-Fit Stretch Jeans for $6.99. It's the best price we could find by $19. Shipping is free for Prime members. Buy Now at Woot! An Amazon Company",
       "published": "2026-12-27T08:35:21+00:00",
       "firstSeen": "2026-12-27T13:34:32.781467+00:00",
-      "updated": "2026-12-29T17:23:12.398038+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
       "history": [
         {
           "date": "2026-12-27T13:34:32.781467+00:00",
@@ -17678,7 +18182,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-29T17:23:12.398038+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -21066,7 +21570,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-29T17:23:12.398038+00:00",
+      "updated": "2026-12-29T23:45:09.900468+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -25140,34 +25644,33 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 9,
-      "checked": "2026-12-29T17:23:12.398038+00:00",
-      "total": 50,
+      "count": 10,
+      "checked": "2026-12-29T23:45:09.900468+00:00",
+      "total": 49,
       "skipped": {
         "unrecognized_product": 35,
-        "article_or_roundup": 4,
-        "multiple_prices": 2
+        "article_or_roundup": 4
       }
     },
     "DealNews Editors": {
       "ok": true,
       "count": 5,
-      "checked": "2026-12-29T17:23:12.398038+00:00",
+      "checked": "2026-12-29T23:45:09.900468+00:00",
       "total": 41,
       "skipped": {
-        "unrecognized_product": 23,
-        "multiple_prices": 4,
-        "article_or_roundup": 9
+        "unrecognized_product": 26,
+        "article_or_roundup": 8,
+        "multiple_prices": 2
       }
     },
     "Slickdeals": {
       "ok": true,
-      "count": 8,
-      "checked": "2026-12-29T17:23:12.398038+00:00",
+      "count": 7,
+      "checked": "2026-12-29T23:45:09.900468+00:00",
       "total": 25,
       "skipped": {
         "unrecognized_product": 16,
-        "article_or_roundup": 1
+        "article_or_roundup": 2
       }
     }
   },
