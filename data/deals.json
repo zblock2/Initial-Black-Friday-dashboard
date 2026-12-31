@@ -1,6 +1,510 @@
 {
-  "generatedAt": "2026-12-31T06:44:38.869564+00:00",
+  "generatedAt": "2026-12-31T17:19:16.688465+00:00",
   "deals": [
+    {
+      "id": "af4c6c67cb1366c54a2f",
+      "title": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
+      "productTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
+      "articleTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
+      "url": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 30.0,
+      "description": "Coostar Winter Boots for Men Insulated Waterproof Snow Boots Cold Weather [amazon.com] is *$29.99 w/ Prime after promo code *VP9LI3DZ* (50% off)* * $29.99 after promo code VP9LI3DZ (50% off) vs....",
+      "published": "2026-12-31T17:17:08+00:00",
+      "firstSeen": "2026-12-23T01:27:51.912731+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-23T01:27:51.912731+00:00",
+          "price": 30.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "c99c3c3b7c19ad46028e",
+      "title": "adidas Men's Kaptir 4.0 Sneakers for from +",
+      "productTitle": "adidas Men's Kaptir 4.0 Sneakers for from +",
+      "articleTitle": "adidas Men's Kaptir 4.0 Sneakers for from $36 + free shipping",
+      "url": "https://www.dealnews.com/adidas-Mens-Kaptir-4-0-Sneakers-for-from-36-free-shipping/22554107.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 36.0,
+      "description": "At Amazon, these adidas Men's Kaptir 4.0 sneakers are up to $54 off the regular price. The $36 price is also $23 below Amazon's 90-day average for the shoes. Shipping is free. Buy Now at Amazon Features Men's sneakers adidas Kaptir 4.0 model Size chart covers sizes 4 to 20",
+      "published": "2026-12-31T17:16:59+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 36.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ead5bfbd8db78ba5c1dc",
+      "title": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) + Free S&H",
+      "productTitle": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) + Free S&H",
+      "articleTitle": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) $16 + Free S&H",
+      "url": "https://slickdeals.net/f/20598192-prime-15-99-dbsono-g901-hybrid-anc-over-ear-bluetooth-headphones-black-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 16.0,
+      "description": "DBsono Store via Amazon [amazon.com] has *dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones *(Black) for *$15.99*. *Shipping is free* with Prime or on $35+ orders. *** Previous *🔥Frontpage...",
+      "published": "2026-12-31T17:03:51+00:00",
+      "firstSeen": "2026-12-28T22:38:41.318145+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-28T22:38:41.318145+00:00",
+          "price": 16.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "b86360eb3005c0ad1a9d",
+      "title": "Refurb Unlocked Apple iPhone Air 256GB Smartphone for from +",
+      "productTitle": "Refurb Unlocked Apple iPhone Air 256GB Smartphone for from +",
+      "articleTitle": "Refurb Unlocked Apple iPhone Air 256GB Smartphone for from $659 + free shipping",
+      "url": "https://www.dealnews.com/Refurb-Unlocked-Apple-iPhone-Air-256-GB-Smartphone-for-from-659-free-shipping/22554064.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 659.0,
+      "description": "This refurb unlocked Apple iPhone Air is $659. That's a new all-time low at Amazon, $90 under the previous one. It's got 256GB of storage and uses an eSIM, a digital version of a SIM card. The battery's guaranteed to have at least 80% capacity, and you'll get a generic charger and cable. Shipping is free. Buy Now at Amazon Features 256GB of storage",
+      "published": "2026-12-31T16:55:44+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 659.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "ed344d9854eb1fd3569e",
+      "title": "Bissell ICONpet Turbo Cordless Stick Vacuum for +",
+      "productTitle": "Bissell ICONpet Turbo Cordless Stick Vacuum for +",
+      "articleTitle": "Bissell ICONpet Turbo Cordless Stick Vacuum for $70 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Bissell-ICONpet-Turbo-Cordless-Stick-Vacuum-for-70-free-shipping-w-Prime/22554061.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 70.0,
+      "description": "At Woot, this Bissell ICONpet Turbo cordless vacuum is $130 under the list price. The stick vacuum converts to a handheld and comes with a motorized brush tool, a crevice tool, and a wall mount. Prime members get free shipping. Buy Now at Woot! An Amazon Company Features 25V lithium-ion battery w/ Turbo Boost mode Converts to a stick, handheld, or ",
+      "published": "2026-12-31T16:52:36+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 70.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "79deab3de108267c3dfc",
+      "title": "adidas Men's Techfit Compression Long Sleeve Training T-Shirt for from +",
+      "productTitle": "adidas Men's Techfit Compression Long Sleeve Training T-Shirt for from +",
+      "articleTitle": "adidas Men's Techfit Compression Long Sleeve Training T-Shirt for from $15 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/adidas-Mens-Techfit-Compression-Long-Sleeve-Training-T-Shirt-for-from-15-free-shipping-w-Prime/22554058.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 15.0,
+      "description": "At Amazon, this adidas Techfit compression shirt is down to as low as $15, which matches its all-time low for Amazon's price. That's $20 off the regular price. Shipping is free for Prime members. Buy Now at Amazon Features Compression fit Long-sleeve training T-shirt Men's regular sizes from X-Small to 3X-Large Tall sizes from Small to 4X-Large Siz",
+      "published": "2026-12-31T16:48:12+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 15.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "2b7004dfde0f0a957f76",
+      "title": "Men's Lightweight Packable Water-Resistant Puffer Jacket for from +",
+      "productTitle": "Men's Lightweight Packable Water-Resistant Puffer Jacket for from +",
+      "articleTitle": "Men's Lightweight Packable Water-Resistant Puffer Jacket for from $20 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Mens-Lightweight-Packable-Water-Resistant-Puffer-Jacket-for-from-20-free-shipping-w-Prime/22554027.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 20.0,
+      "description": "This TBMPOY men's puffer jacket is up to 52% off at Amazon. The $20 price matches the all-time low on Amazon. The packable, water-resistant jacket weighs 13 oz. Shipping is free for Prime members. Buy Now at Amazon Features 100% nylon fabric Weighs 13.2 oz. Insulated quilted design Water-resistant and packable for travel Zipper closure Band-style c",
+      "published": "2026-12-31T16:29:42+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 20.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "92fd2009581be86bd684",
+      "title": "Costco Members: Lucky Men's 410 Jeans (Blue or Dark Blue) + Free S&H",
+      "productTitle": "Costco Members: Lucky Men's 410 Jeans (Blue or Dark Blue) + Free S&H",
+      "articleTitle": "Costco Members: Lucky Men's 410 Jeans (Blue or Dark Blue) $23 + Free S&H",
+      "url": "https://slickdeals.net/f/20610285-lucky-men-s-410-jean-22-99-blue-or-dark-blue-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Clothing",
+      "price": 23.0,
+      "description": "https://www.costco.com/p/-/4201002350 $5 OFF $5 manufacturer's savings is valid 12/29/26 through 01/10/27. While supplies last. Limit 10 per member. Buy More & Save Clothing Buy 5-9...",
+      "published": "2026-12-31T16:07:35+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 23.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "e9f45f6a29533da31759",
+      "title": "Gildan Men's Heavy Cotton T-Shirt for +",
+      "productTitle": "Gildan Men's Heavy Cotton T-Shirt for +",
+      "articleTitle": "Gildan Men's Heavy Cotton T-Shirt for $10 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Gildan-Mens-Heavy-Cotton-T-Shirt-for-10-free-shipping-w-Prime/22554001.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 10.0,
+      "description": "This Gildan men's T-shirt is $10 at Amazon in the color White, matching the lowest price we've seen in the last year. It's available at this price in sizes S to 2XL. Shipping is free for Prime members. Buy Now at Amazon Features 100% cotton fabric in solid colors Medium-weight fabric with no stretch Pull-on casual style Size chart lists 2XL for 50\"",
+      "published": "2026-12-31T16:06:45+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 10.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "7c6fc7e14ce4559dee6b",
+      "title": "Milwaukee SAE/Metric Ratchet & Socket 153-Piece Mechanics Tool Set for +",
+      "productTitle": "Milwaukee SAE/Metric Ratchet & Socket 153-Piece Mechanics Tool Set for +",
+      "articleTitle": "Milwaukee SAE/Metric Ratchet & Socket 153-Piece Mechanics Tool Set for $349 + free shipping",
+      "url": "https://www.dealnews.com/Milwaukee-SAE-Metric-Ratchet-Socket-153-Piece-Mechanics-Tool-Set-for-349-free-shipping/22553993.html?iref=rss",
+      "source": "DealNews",
+      "category": "Home & Garden",
+      "price": 349.0,
+      "description": "This Milwaukee mechanics tool set is $349 at Home Depot, down from $599. You get 153 pieces in SAE and metric sizes, with 1/4\", 3/8\", and 1/2\" drives. The ratchets have 90 teeth, so they only need a 4-degree swing of the handle in tight spots. Buy Now at Home Depot Features 153-piece ratchet and socket set 1/4\", 3/8\", and 1/2\" drive sizes Covers bo",
+      "published": "2026-12-31T16:01:01+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 349.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "153-PIECE",
+      "group": "153-PIECE",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "e2b020ec37b6a839c829",
+      "title": "Ninja 5.5-Quart 5-in-1 Air Fryer XL for +",
+      "productTitle": "Ninja 5.5-Quart 5-in-1 Air Fryer XL for +",
+      "articleTitle": "Ninja 5.5-Quart 5-in-1 Air Fryer XL for $100 + free shipping",
+      "url": "https://www.dealnews.com/Ninja-5-5-Quart-5-in-1-Air-Fryer-XL-for-100-free-shipping/22553987.html?iref=rss",
+      "source": "DealNews",
+      "category": "Appliances",
+      "price": 100.0,
+      "description": "Amazon has this Ninja Air Fryer XL for $80 off the regular price. The current price is also $63 below Amazon's 90-day average for this model. Shipping is free. Buy Now at Amazon Features 5.5-qt. nonstick basket with a removable crisper plate Fits up to 3 lbs. of French fries or chicken wings Air fry, air roast, bake, reheat, and dehydrate functions",
+      "published": "2026-12-31T15:55:27+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 100.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "5-QUART",
+      "group": "5-QUART",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "9f90b6244aa11dd8201f",
+      "title": "Columbia Men's PHG Game Flag II Hoodie for from +",
+      "productTitle": "Columbia Men's PHG Game Flag II Hoodie for from +",
+      "articleTitle": "Columbia Men's PHG Game Flag II Hoodie for from $23 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/Columbia-Mens-PHG-Game-Flag-II-Hoodie-for-from-23-free-shipping-w-Prime/22553984.html?iref=rss",
+      "source": "DealNews",
+      "category": "Clothing",
+      "price": 23.0,
+      "description": "This Columbia men's hoodie is $32 off the regular price at Amazon. The current price also matches the all-time low for Amazon's own sales of this hoodie. Shipping is free for Prime members. Buy Now at Amazon Features 67% cotton and 33% polyester fabric Pullover design with a hood Regular fit Non-stretch fabric Men's adult sizing",
+      "published": "2026-12-31T15:47:22+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 23.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "f4680757503f49b4e95f",
+      "title": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones for +",
+      "productTitle": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones for +",
+      "articleTitle": "Beats Studio Pro Wireless Noise Cancelling Over-Ear Headphones for $150 + free shipping",
+      "url": "https://www.dealnews.com/Beats-Studio-Pro-Wireless-Noise-Cancelling-Over-Ear-Headphones-for-150-free-shipping/22553970.html?iref=rss",
+      "source": "DealNews",
+      "category": "Electronics",
+      "price": 150.0,
+      "description": "At Amazon, these Beats Studio Pro headphones in Sandstone are $150 off the regular price. They're $20 cheaper than what we saw in May and within $1 of their all-time low. The headphones have active noise cancelling and up to 40 hours of battery life. Shipping is free. Buy Now at Amazon Features Active noise cancelling w/ Transparency mode Up to 40 ",
+      "published": "2026-12-31T15:43:48+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 150.0,
+          "retailer": "DealNews"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "16b34b2b13fa87f5c879",
+      "title": "TreasureMax Stretchy Nylon Sport Soft Band for Apple Watch w/ Magnetic Clasp",
+      "productTitle": "TreasureMax Stretchy Nylon Sport Soft Band for Apple Watch w/ Magnetic Clasp",
+      "articleTitle": "TreasureMax Stretchy Nylon Sport Soft Band for Apple Watch w/ Magnetic Clasp $5",
+      "url": "https://slickdeals.net/f/20609028-treasuremax-stretchy-nylon-sport-soft-band-for-apple-watch-w-magnetic-clasp-5-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 5.0,
+      "description": "HONORICH via Amazon [amazon.com] has *TreasureMax Stretchy Nylon Apple Watch Sport Band w/ Magnetic Clasp (38-49mm, Various Colors)* on sale for $9.99 - 50% off when you apply promo code L8X5RGA5 at...",
+      "published": "2026-12-31T15:34:43+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 5.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "d19ec556fdce78bdace3",
+      "title": "SuperNaNa Magnetic Silicone Sport Band for Apple Watch (Various)",
+      "productTitle": "SuperNaNa Magnetic Silicone Sport Band for Apple Watch (Various)",
+      "articleTitle": "SuperNaNa Magnetic Silicone Sport Band for Apple Watch (Various) $4.60",
+      "url": "https://slickdeals.net/f/20608986-supernana-magnetic-silicone-sport-band-for-apple-watch-starlight-4-59-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 4.6,
+      "description": "SuperNaNa via Amazon [amazon.com] has *SuperNaNa Magnetic Silicone Sport Band for Apple Watch (Starlight)* on sale for $10.27 -$5.68 w/ code JNS6KG9B = *$4.59*. Shipping is free w/ Prime or on orders...",
+      "published": "2026-12-31T15:34:15+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 4.6,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "489981c15032eb459537",
+      "title": "The North Face Vault Everyday Laptop Backpack for +",
+      "productTitle": "The North Face Vault Everyday Laptop Backpack for +",
+      "articleTitle": "The North Face Vault Everyday Laptop Backpack for $39.20 + free shipping w/ Prime",
+      "url": "https://www.dealnews.com/The-North-Face-Vault-Everyday-Laptop-Backpack-for-39-20-free-shipping-w-Prime/22553946.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Electronics",
+      "price": 39.2,
+      "description": "At Amazon, The North Face Vault backpack in the color Anthracite Grey drops to $39 with the on-page coupon, down from the regular price of $70. That's $20 less than the average price we've seen the over the last three months and matches the all-time low for this item. The bag has a water-repellent finish and a back support system endorsed by the Am",
+      "published": "2026-12-31T15:22:34+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 39.2,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "6b5ad9b2e66143032df3",
+      "title": "Acer Aspire Go 15.6\" FHD Laptop: AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD + Free S&H",
+      "productTitle": "Acer Aspire Go 15.6\" FHD Laptop: AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD + Free S&H",
+      "articleTitle": "Acer Aspire Go 15.6\" FHD Laptop: AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD $679 + Free S&H",
+      "url": "https://slickdeals.net/f/20604537-acer-aspire-go-15-6-fhd-laptop-amd-ryzen-7-7730u-32gb-ram-1tb-ssd-679-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Electronics",
+      "price": 679.0,
+      "description": "Acer Aspire Go 15.6\" FHD Laptop, AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD, Windows 11 Home $679 https://www.walmart.com/ip/Acer-A...8052571766",
+      "published": "2026-12-31T15:12:07+00:00",
+      "firstSeen": "2026-12-31T17:19:16.688465+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-31T17:19:16.688465+00:00",
+          "price": 679.0,
+          "retailer": "Slickdeals"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
+    {
+      "id": "27e9a35abc208fa129e8",
+      "title": "Apple AirPods 4 Wireless Earbuds for +",
+      "productTitle": "Apple AirPods 4 Wireless Earbuds for +",
+      "articleTitle": "Apple AirPods 4 Wireless Earbuds for $84 + free shipping",
+      "url": "https://www.dealnews.com/Apple-Air-Pods-4-Wireless-Earbuds-for-84-free-shipping/22532450.html?iref=rss-f1682",
+      "source": "DealNews Editors",
+      "category": "Electronics",
+      "price": 84.0,
+      "description": "Walmart has the Apple AirPods 4 at $15 off. That price sits $6 below the 90-day average. The earbuds are rated for up to 30 hours of total listening time with the charging case and carry an IP54 dust, sweat, and water resistance rating. Shipping is free on this order, too. Buy Now at Walmart Features Up to 5 hours of listening time per charge Up to",
+      "published": "2026-12-31T14:47:19+00:00",
+      "firstSeen": "2026-12-23T19:06:10.100188+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
+      "history": [
+        {
+          "date": "2026-12-23T19:06:10.100188+00:00",
+          "price": 84.0,
+          "retailer": "DealNews Editors"
+        }
+      ],
+      "retailer": "",
+      "feed": true,
+      "isProduct": true,
+      "matchConfidence": "medium",
+      "model": "",
+      "group": "",
+      "linkType": "deal_article"
+    },
     {
       "id": "f67ca74ae3033d3dfb16",
       "title": "Nike Men's Run Swift 3 Road Running Shoes (White/Green Spark/Midnight Navy) + Free S&H",
@@ -1469,7 +1973,7 @@
       "description": "This 40\" x 24\" edx electric standing desk is $69 at Walmart. That's $61 off the regular price. It moves between 28\" and 46\" high, has three memory buttons, and holds up to 154 lbs. Shipping is free on this order, too. Buy Now at Walmart Features 40\" x 24\" wooden desktop Height adjusts from 28.4\" to 46.5\" 3 memory buttons for saved heights Holds up ",
       "published": "2026-12-29T20:30:59+00:00",
       "firstSeen": "2026-12-29T23:45:09.900468+00:00",
-      "updated": "2026-12-31T06:44:38.869564+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
       "history": [
         {
           "date": "2026-12-29T23:45:09.900468+00:00",
@@ -2259,34 +2763,6 @@
           "date": "2026-12-28T22:38:41.318145+00:00",
           "price": 20.0,
           "retailer": "DealNews"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "ead5bfbd8db78ba5c1dc",
-      "title": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) + Free S&H",
-      "productTitle": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) + Free S&H",
-      "articleTitle": "Prime: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) $16 + Free S&H",
-      "url": "https://slickdeals.net/f/20598192-prime-15-99-dbsono-g901-hybrid-anc-over-ear-bluetooth-headphones-black-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Electronics",
-      "price": 16.0,
-      "description": "DBsono Store via Amazon [amazon.com] has *dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones *(Black) for *$15.99*. *Shipping is free* with Prime or on $35+ orders. *** Previous *🔥Frontpage...",
-      "published": "2026-12-28T22:02:39+00:00",
-      "firstSeen": "2026-12-28T22:38:41.318145+00:00",
-      "updated": "2026-12-28T22:38:41.318145+00:00",
-      "history": [
-        {
-          "date": "2026-12-28T22:38:41.318145+00:00",
-          "price": 16.0,
-          "retailer": "Slickdeals"
         }
       ],
       "retailer": "",
@@ -4611,34 +5087,6 @@
           "date": "2026-12-25T18:48:50.114040+00:00",
           "price": 65.0,
           "retailer": "DealNews"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "af4c6c67cb1366c54a2f",
-      "title": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
-      "productTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) + Free S&H",
-      "articleTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
-      "url": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Clothing",
-      "price": 30.0,
-      "description": "Coostar Winter Boots for Men Insulated Waterproof Snow Boots Cold Weather [amazon.com] is *$29.99 w/ Prime after promo code *VP9LI3DZ* (50% off)* * $29.99 after promo code VP9LI3DZ (50% off) vs....",
-      "published": "2026-12-25T17:27:17+00:00",
-      "firstSeen": "2026-12-23T01:27:51.912731+00:00",
-      "updated": "2026-12-25T18:48:50.114040+00:00",
-      "history": [
-        {
-          "date": "2026-12-23T01:27:51.912731+00:00",
-          "price": 30.0,
-          "retailer": "Slickdeals"
         }
       ],
       "retailer": "",
@@ -7052,34 +7500,6 @@
           "date": "2026-12-23T10:22:06.596725+00:00",
           "price": 84.0,
           "retailer": "DealNews"
-        }
-      ],
-      "retailer": "",
-      "feed": true,
-      "isProduct": true,
-      "matchConfidence": "medium",
-      "model": "",
-      "group": "",
-      "linkType": "deal_article"
-    },
-    {
-      "id": "27e9a35abc208fa129e8",
-      "title": "Apple AirPods 4 Wireless Earbuds for +",
-      "productTitle": "Apple AirPods 4 Wireless Earbuds for +",
-      "articleTitle": "Apple AirPods 4 Wireless Earbuds for $84 + free shipping",
-      "url": "https://www.dealnews.com/Apple-Air-Pods-4-Wireless-Earbuds-for-84-free-shipping/22532450.html?iref=rss-f1682",
-      "source": "DealNews Editors",
-      "category": "Electronics",
-      "price": 84.0,
-      "description": "Walmart has the Apple AirPods 4 at $15 off. That price sits $6 below the 90-day average. The earbuds are rated for up to 30 hours of total listening time with the charging case and carry an IP54 dust, sweat, and water resistance rating. Shipping is free on this order, too. Buy Now at Walmart Features Up to 5 hours of listening time per charge Up to",
-      "published": "2026-12-23T08:33:25+00:00",
-      "firstSeen": "2026-12-23T19:06:10.100188+00:00",
-      "updated": "2026-12-24T01:33:05.546147+00:00",
-      "history": [
-        {
-          "date": "2026-12-23T19:06:10.100188+00:00",
-          "price": 84.0,
-          "retailer": "DealNews Editors"
         }
       ],
       "retailer": "",
@@ -19162,7 +19582,7 @@
       "description": "With promo code \"DEALS34\", the Welax S3 Pro ergonomic office chair in Black drops to $179.99 at Welax during the Cyber Monday sale, down from $329.99. That is the lowest price of the year for this chair, and it is backed by price protection. Stay comfortable and supported through long workdays with this ergonomic office chair featuring adjustable l",
       "published": "2026-11-30T16:00:00+00:00",
       "firstSeen": "2026-12-01T05:52:56.609477+00:00",
-      "updated": "2026-12-31T06:44:38.869564+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
       "history": [
         {
           "date": "2026-12-01T05:52:56.609477+00:00",
@@ -22550,7 +22970,7 @@
       "description": "Reduce airborne pet hair, dander, odors, and dust with this dual-intake air purifier featuring HEPA filtration, automatic air-quality sensors, and quiet operation. With promo code \"DEALNEWS18\", the Oneisall Pet Air Purifier drops to $73.79 during the Oneisall Black Friday event, down from $180. Deal ends December 31. Buy Now at Oneisall Features Co",
       "published": "2026-11-27T05:01:00+00:00",
       "firstSeen": "2026-11-27T23:31:39.024391+00:00",
-      "updated": "2026-12-31T06:44:38.869564+00:00",
+      "updated": "2026-12-31T17:19:16.688465+00:00",
       "history": [
         {
           "date": "2026-11-27T23:31:39.024391+00:00",
@@ -26624,33 +27044,33 @@
   "sources": {
     "DealNews": {
       "ok": true,
-      "count": 8,
-      "checked": "2026-12-31T06:44:38.869564+00:00",
+      "count": 10,
+      "checked": "2026-12-31T17:19:16.688465+00:00",
       "total": 50,
       "skipped": {
-        "unrecognized_product": 32,
-        "article_or_roundup": 8,
+        "unrecognized_product": 37,
+        "article_or_roundup": 1,
         "multiple_prices": 2
       }
     },
     "DealNews Editors": {
       "ok": true,
-      "count": 3,
-      "checked": "2026-12-31T06:44:38.869564+00:00",
+      "count": 5,
+      "checked": "2026-12-31T17:19:16.688465+00:00",
       "total": 41,
       "skipped": {
+        "unrecognized_product": 25,
         "article_or_roundup": 10,
-        "unrecognized_product": 28
+        "multiple_prices": 1
       }
     },
     "Slickdeals": {
       "ok": true,
-      "count": 4,
-      "checked": "2026-12-31T06:44:38.869564+00:00",
+      "count": 6,
+      "checked": "2026-12-31T17:19:16.688465+00:00",
       "total": 25,
       "skipped": {
-        "unrecognized_product": 20,
-        "article_or_roundup": 1
+        "unrecognized_product": 19
       }
     }
   },
